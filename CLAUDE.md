@@ -26,8 +26,11 @@ This file sums up the recent work on the owner's other public surfaces
   GitHub profile, describe that work generically, with no details. The site's
   Motorola copy comes from `motorola_experience.md` (local only, git-ignored:
   it holds internal figures and names; read its "Do not publish" section first)
-  via `PRODUCT.md`: Falcon, the routed multi-agent redesign, MCP tools, the
-  Google Chat app, Supply Compass, with verified figures.
+  via `PRODUCT.md`: the production supply-chain AI agent, its routed
+  multi-agent redesign, MCP tools, the Google Chat app and a supply-risk web
+  app, with verified figures. Never publish internal project or product names
+  from that document; describe the systems instead (owner, 2026-12-10). This
+  file and PRODUCT.md are served publicly by GitHub Pages too.
   At work he uses AWS and partly GCP.
 - Previously at ALDI Tech Hub, where he built internal AI solutions on Azure.
 - Contact: rezart392@gmail.com · LinkedIn https://www.linkedin.com/in/rezart-abazi/ · GitHub https://github.com/rezart95
