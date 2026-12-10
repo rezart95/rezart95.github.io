@@ -74,7 +74,7 @@ None uses AWS or GCP; all are self-hosted on Coolify behind Cloudflare. Never at
 Dropped, never shown: Restok inventory app, Fashion Procurement placeholder, "AI Lawyer" at avokatiyt.al (superseded by LegalHub), the old onrender.com demo links.
 
 ### Toolbox (matches the GitHub profile)
-LangGraph · Langfuse · MCP · RAG · Fine-tuning · Python · FastAPI · PostgreSQL · React · Docker · AWS · GCP · Azure.
+LangGraph · Langfuse · MCP · RAG · Python · FastAPI · Docker · AWS · GCP · Azure.
 
 ### Owner decisions, 2026-11-08 (override the repo-verified figures for display)
 - Tone: **not job-seeking.** The owner does not want to read as waiting to be picked by a recruiter. No hiring asks; the contact block is a quiet row (email in body size, LinkedIn, GitHub, CV), never a headline.
@@ -97,7 +97,7 @@ LangGraph · Langfuse · MCP · RAG · Fine-tuning · Python · FastAPI · Postg
 ### Owner decisions, 2026-12-10
 - The ML Thesis placeholder is now **FBGC**, with the project's own punched-card logo, on the site and the profile dock. It has no public URL; keep the `#thesis` anchor.
 - Profile dock order (most important first): MiredheLire, FashionPricing, LegalHub, Footbolski, Fiscal Manager, Statement Lens, FBGC. Statement Lens is back on the dock only, not on the site.
-- Profile toolbox drops PostgreSQL, React and Fine-tuning; the website link on the profile reads "My Website".
+- Profile and site toolbox drop PostgreSQL, React and Fine-tuning; the website link on the profile reads "My Website".
 
 ## Brand Commitments
 

@@ -1,5 +1,5 @@
 // Offline cache for the installed site. Bump VERSION whenever shipped files change.
-const VERSION = 'v6-2026-12-10';
+const VERSION = 'v7-2026-12-10';
 const CACHE = `rezart-${VERSION}`;
 const CORE = [
   './',
