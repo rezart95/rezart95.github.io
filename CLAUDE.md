@@ -46,13 +46,13 @@ What the profile shows now, from top to bottom:
      AGENTS (gold), MCP, EVALS, GUARDRAILS, RAG, TOOLS, FINE-TUNING, MEMORY,
      CONTEXT, EMBEDDINGS.
 2. **Project dock** (`assets/dock/*.svg`), joined under the banner as one dark
-   panel: a "MY WORK" tile linking to this website, then six tiles: Footbolski,
-   MiredheLire, FashionPricing, Fiscal Manager and LegalHub (each with the app's
-   own icon, linking to the live product), and an "ML Thesis" placeholder
-   linking to this site's `#thesis` row (since 2026-11-24).
-3. Toolbox line: LangGraph · Langfuse · MCP · RAG · Fine-tuning · Python ·
-   FastAPI · PostgreSQL · React · Docker · AWS · GCP · Azure.
-4. Contact line: LinkedIn · rezart95.github.io · email.
+   panel: a "MY WORK" tile linking to this website, then seven tiles, most
+   important first: MiredheLire, FashionPricing, LegalHub, Footbolski, Fiscal
+   Manager, Statement Lens (each with the app's own icon, linking to the live
+   product), and FBGC linking to this site's `#thesis` row (since 2026-12-10).
+3. Toolbox line: LangGraph · Langfuse · MCP · RAG · Python · FastAPI · Docker ·
+   AWS · GCP · Azure.
+4. Contact line: LinkedIn · My Website · email.
 
 The profile carries almost no prose, by design: **the website is where the
 project stories are told.** That makes the website the place for the
@@ -155,10 +155,11 @@ Never attribute AWS or GCP to a project.
      https://github.com/user-attachments/assets/44c77343-6916-4af2-86d1-dd8a294d306b
 6. **LegalHub** (https://legalhub.al; repo avokati / LegalHub). Albanian legal
    assistant using LangGraph RAG over Albanian legislation.
-7. **ML Thesis** (placeholder, since 2026-11-24): a machine learning project
-   for the owner's bachelor thesis, in preparation. No name, link, stack or
-   results yet; show it only as "in preparation". Its icon is a placeholder
-   mark (a classifier's S-curve between two classes of points).
+7. **FBGC** (called ML Thesis until 2026-12-10; repo facebook-gender-classifier,
+   going private): a remake of the owner's 2019 bachelor thesis in Statistics,
+   asking whether Facebook activity and personality scores predict the gender
+   on a profile. In preparation, no public URL: keep the `#thesis` anchor. Its
+   icon is the project's punched-card logo.
 
 Dropped and not to be shown: the Restok inventory app and the Fashion
 Procurement placeholder.

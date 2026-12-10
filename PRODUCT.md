@@ -67,9 +67,9 @@ None uses AWS or GCP; all are self-hosted on Coolify behind Cloudflare. Never at
 2. **MiredheLire**: https://miredhelire.al (private). Albanian price comparison: scrapes Albanian shops and groups offers into canonical products, about 19,730 products from 12 shops in the new catalogue on UAT (production still runs older logic); owner, 2026-11-24: now over 1 million products. Pipeline of specialised Claude agents: Haiku identity extraction; Sonnet identity agent on the Claude Agent SDK with MCP tools (catalog search, web search, page fetch); Sonnet category placement; Opus repair agent that opens code-fix PRs (**built, not deployed**). Deterministic checks on every verdict; cost ledger with budgets. Redis/arq, Next.js, Prometheus.
 3. **FashionPricing**: https://fashionpricing.com (private). B2B competitive pricing intelligence for Polish fashion brands; tracks 26 brands with variant-level price history (owner, 2026-11-24: now over 50). AI analyst "Emily": LangGraph, Haiku input guard, Sonnet ReAct agent over 15 read-only analytics tools, traced in Langfuse. Next.js. **No customers claimed.**
 4. **Fiscal Manager** (called Almanac until 2026-11-24, new robot-and-loupe mark): https://fiscalmanager.uk (private repo bank-expense-tracker-ai). Turns a household's bank statements into a reconciled ledger with analytics and a review queue; used by a household of two. Multi-signal categorisation: rules, merchant matching, Perplexity web enrichment, Claude batch classification, and a two-framing consensus that sends disagreements to human review. The AI analyst chat is **specced, not built**: never claim it.
-5. **Statement Lens** (called My Finances Analyst until 2026-11-24): https://my.fiscalmanager.uk (private). **Not shown on the site or the profile dock** since 2026-11-24: the owner considers it redundant with Fiscal Manager. Bank Millennium statements read by Azure AI Document Intelligence, categorised, charted in a React dashboard; 1,328 real transactions, Oct 2019 – Jan 2022.
+5. **Statement Lens** (called My Finances Analyst until 2026-11-24): https://my.fiscalmanager.uk (private). Not shown on the site since 2026-11-24 (the owner considers it redundant with Fiscal Manager); back on the profile dock since 2026-12-10 at the owner's request. Bank Millennium statements read by Azure AI Document Intelligence, categorised, charted in a React dashboard; 1,328 real transactions, Oct 2019 – Jan 2022.
 6. **LegalHub**: https://legalhub.al. Albanian legal assistant, LangGraph RAG over Albanian legislation.
-7. **ML Thesis** (placeholder): a machine learning project for the owner's bachelor thesis, in preparation. No name, link, stack or results yet; show it only as "in preparation" until the owner supplies details.
+7. **FBGC** (called ML Thesis until 2026-12-10; repo rezart95/facebook-gender-classifier, going private): a remake of the owner's 2019 bachelor thesis in Statistics (University of Padova): can Facebook activity and personality scores predict the gender on a profile? In preparation, **no public URL**: the row and the dock tile stay on this site's `#thesis` anchor. Logo: a punched card whose red logistic curve separates filled from open punches.
 
 Dropped, never shown: Restok inventory app, Fashion Procurement placeholder, "AI Lawyer" at avokatiyt.al (superseded by LegalHub), the old onrender.com demo links.
 
@@ -93,6 +93,11 @@ LangGraph · Langfuse · MCP · RAG · Fine-tuning · Python · FastAPI · Postg
 - **Statement Lens (My Finances Analyst) is removed** from the site and the profile dock as redundant with Fiscal Manager. Its row is replaced by the **ML Thesis** placeholder (`#thesis`), whose icon is a placeholder mark (a classifier's S-curve between two classes of points) until the project has its own.
 - The cover and meta copy count **five** products.
 - Motorola: the supply-chain risk management app sits under "What I built" as "Also at Motorola"; the key figures belong to the multi-agent system only.
+
+### Owner decisions, 2026-12-10
+- The ML Thesis placeholder is now **FBGC**, with the project's own punched-card logo, on the site and the profile dock. It has no public URL; keep the `#thesis` anchor.
+- Profile dock order (most important first): MiredheLire, FashionPricing, LegalHub, Footbolski, Fiscal Manager, Statement Lens, FBGC. Statement Lens is back on the dock only, not on the site.
+- Profile toolbox drops PostgreSQL, React and Fine-tuning; the website link on the profile reads "My Website".
 
 ## Brand Commitments
 
