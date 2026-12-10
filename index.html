@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rezart Abazi · Senior AI Engineer</title>
-  <meta name="description" content="Rezart Abazi, Senior AI Engineer in Kraków. Multi-agent systems, RAG and agentic AI in production, plus five AI products he builds and runs himself.">
+  <meta name="description" content="Rezart Abazi, Senior AI Engineer in Kraków. Production AI agents, multi-agent systems, RAG and the infrastructure they run on, plus six projects of his own.">
   <meta name="theme-color" content="#FFFFFF">
   <link rel="canonical" href="https://rezart95.github.io/">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Rezart Abazi · Senior AI Engineer">
-  <meta property="og:description" content="Multi-agent systems, RAG and agentic AI in production, plus five AI products built and run end to end.">
+  <meta property="og:description" content="Production AI agents, multi-agent systems, RAG and the infrastructure they run on, plus six projects of his own.">
   <meta property="og:url" content="https://rezart95.github.io/">
   <meta property="og:image" content="https://rezart95.github.io/images/portrait.webp">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -20,14 +20,14 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="preload" href="assets/fonts/Geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=9">
   <script>document.documentElement.classList.add('js')</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Rezart Abazi",
-    "jobTitle": "Senior AI Engineer",
+    "jobTitle": "Supply Chain AI Engineer",
     "worksFor": { "@type": "Organization", "name": "Motorola Solutions" },
     "address": { "@type": "PostalAddress", "addressLocality": "Kraków", "addressCountry": "PL" },
     "email": "mailto:rezart392@gmail.com",
@@ -50,7 +50,7 @@
       <nav class="masthead__nav" aria-label="Sections">
         <a href="#now">Now</a>
         <a href="#experience">Experience</a>
-        <a href="#products">Products</a>
+        <a href="#products">Projects</a>
         <a href="#contact">Contact</a>
       </nav>
       <a class="masthead__cv" href="Rezart_Abazi_AI_Engineer.pdf" target="_blank" rel="noopener">CV <svg class="icon"><use href="#i-down"/></svg></a>
@@ -64,7 +64,7 @@
       <div class="cover__text">
         <h1 class="cover__title" id="cover-title">Rezart Abazi</h1>
         <p class="cover__role">Senior AI Engineer</p>
-        <p class="cover__pitch">I build multi-agent and RAG systems that hold up in front of real users: at work for an entire supply-chain department, after hours for five products I run myself.</p>
+        <p class="cover__pitch">I design and ship AI agents, RAG and the infrastructure they run on: at work for a global supply chain, after hours in six projects of my own.</p>
         <div class="cover__actions">
           <a class="btn btn--solid" href="mailto:rezart392@gmail.com">Email me</a>
           <a class="btn" href="https://www.linkedin.com/in/rezart-abazi/" target="_blank" rel="noopener">LinkedIn <svg class="icon"><use href="#i-arrow"/></svg></a>
@@ -82,30 +82,30 @@
         <div class="spread__head">
           <div class="employer">
             <img class="employer__logo" src="images/logos/motorola-solutions-on-dark.png" alt="Motorola Solutions logo" width="320" height="275">
-            <p class="employer__name">Senior AI Engineer</p>
+            <p class="employer__name">Supply Chain AI Engineer</p>
             <p class="employer__role">Feb 2026 – present</p>
           </div>
-          <h2 class="spread__title" id="now-title">An internal multi-agent system for the supply-chain department, about 1,500 people.</h2>
+          <h2 class="spread__title" id="now-title">Falcon: an AI agent that answers supply-chain questions in plain English, straight from the company's data warehouse.</h2>
         </div>
 
         <div class="figures">
-          <p class="figures__period">First 100 days after launch</p>
+          <p class="figures__period">In production since July 2026</p>
           <div class="figure figure--lead">
-            <p class="figure__value"><span class="num" data-to="14000">14,000</span><span class="figure__plus">+</span></p>
-            <p class="figure__label">queries asked</p>
+            <p class="figure__value"><span class="num" data-to="13000">13,000</span><span class="figure__plus">+</span></p>
+            <p class="figure__label">questions answered, August to November</p>
           </div>
           <dl class="figure-list">
             <div class="figure">
-              <dt class="figure__label">Unique users</dt>
-              <dd class="figure__value"><span class="num" data-to="800">800</span><span class="figure__plus">+</span></dd>
+              <dt class="figure__label">Active users</dt>
+              <dd class="figure__value"><span class="num" data-to="300">300</span><span class="figure__plus">+</span></dd>
             </div>
             <div class="figure">
-              <dt class="figure__label">Requests handled</dt>
-              <dd class="figure__value"><span class="num" data-to="50000">50,000</span><span class="figure__plus">+</span></dd>
+              <dt class="figure__label">Merged pull requests</dt>
+              <dd class="figure__value"><span class="num" data-to="190">190</span><span class="figure__plus">+</span></dd>
             </div>
             <div class="figure">
-              <dt class="figure__label">Average time to answer</dt>
-              <dd class="figure__value"><span class="figure__approx">~</span><span class="num" data-to="20">20</span><span class="figure__unit">s</span></dd>
+              <dt class="figure__label">Automated tests</dt>
+              <dd class="figure__value"><span class="num" data-to="1000">1,000</span><span class="figure__plus">+</span></dd>
             </div>
           </dl>
         </div>
@@ -117,27 +117,27 @@
       <h2 class="chapter__title" id="built-title">What I built</h2>
       <ol class="decisions">
         <li>
-          <h3>Questions in plain language</h3>
-          <p>People ask in plain language. The system finds the right tables through MCP tools over the metadata catalog, writes the SQL and runs it on Amazon Redshift.</p>
+          <h3>A routed multi-agent design</h3>
+          <p>Leading Falcon's move to domain specialists: a fast router picks the domains a question needs and one specialist writes the SQL. Designed from 2,700+ production traces and tested by A/B evaluation before it ships.</p>
         </li>
         <li>
-          <h3>A multi-agent architecture</h3>
-          <p>I designed and implemented the improved multi-agent architecture behind it.</p>
+          <h3>Tools over MCP</h3>
+          <p>The agent reaches the data catalog and the warehouse through MCP servers with a read-only SQL guard. I deployed them on AWS Lambda, then moved them onto the company's Kubernetes agent platform.</p>
         </li>
         <li>
-          <h3>Inside Google Chat</h3>
-          <p>Integrated through the Google Chat SDK, so business users ask where they already work, without learning a new tool.</p>
+          <h3>Falcon in Google Chat</h3>
+          <p>Designed and built end to end: an instant reply, a live progress message while the agent works, the answer and feedback in one place, and broadcasts for releases and outages.</p>
         </li>
         <li>
-          <h3>Tested in Langfuse</h3>
-          <p>Answer quality is tested and traced in Langfuse, so the agents are judged on evidence.</p>
+          <h3>Measured and hardened</h3>
+          <p>Traced and evaluated in Langfuse, cost and latency diagnosed from production traces, per-user data access enforced in the data layer, penetration-test fixes and CI/CD to AWS.</p>
         </li>
       </ol>
       <div class="also">
         <p class="also__label">Also at Motorola</p>
         <div class="also__body">
-          <h3>Supply-chain risk management</h3>
-          <p>An agentic app that gives the business a better handle on its high-risk components.</p>
+          <h3>Supply Compass</h3>
+          <p>Architected a supply-risk web app for planners and leadership, from proof of concept to a private AWS deployment with Okta sign-in; now adding an AI recap for every part.</p>
         </div>
       </div>
     </section>
@@ -188,7 +188,7 @@
 
     <!-- Products -->
     <section class="chapter wrap" id="products" aria-labelledby="products-title">
-      <h2 class="chapter__title" id="products-title">Products I build and run myself</h2>
+      <h2 class="chapter__title" id="products-title">My projects</h2>
 
       <ol class="products">
         <li class="product">
@@ -196,70 +196,72 @@
             <img class="app-icon" src="images/apps/miredhelire.webp" alt="" width="44" height="44">
             <div>
               <h3>MiredheLire</h3>
-              <a href="https://miredhelire.al" target="_blank" rel="noopener">miredhelire.al <svg class="icon"><use href="#i-arrow"/></svg></a>
+              <p class="product-head__links"><a href="https://miredhelire.al" target="_blank" rel="noopener">miredhelire.al <svg class="icon"><use href="#i-arrow"/></svg></a></p>
             </div>
-            <p class="product__figure"><span class="product__num">1M+</span><span>products</span></p>
           </div>
-          <p class="product__what">Price comparison for Albania: it scrapes the shops and groups every offer into one canonical product.</p>
-          <p class="product__how">An orchestrated agentic system runs it end to end: agents identify each offer, match it to its product and file it in the right category, with deterministic checks on every verdict and a budget on every run.</p>
+          <p class="product__what">Price comparison for Albania, kept current by agents that scrape the shops and merge every offer into one product.</p>
+          <p class="product__how">An orchestrated agentic system runs it end to end: agents identify each offer, match it to its product and file its category, with deterministic checks on every verdict and a budget on every run.</p>
+          <p class="product__figure"><span class="product__num">1M+</span><span>products</span></p>
         </li>
         <li class="product">
           <div class="product-head">
             <img class="app-icon" src="images/apps/fashionpricing.webp" alt="" width="44" height="44">
             <div>
               <h3>FashionPricing</h3>
-              <a href="https://fashionpricing.com" target="_blank" rel="noopener">fashionpricing.com <svg class="icon"><use href="#i-arrow"/></svg></a>
+              <p class="product-head__links"><a href="https://fashionpricing.com" target="_blank" rel="noopener">fashionpricing.com <svg class="icon"><use href="#i-arrow"/></svg></a></p>
             </div>
-            <p class="product__figure"><span class="product__num">50+</span><span>brands tracked</span></p>
           </div>
-          <p class="product__what">Competitive pricing intelligence for Polish fashion brands, with price history down to each variant.</p>
-          <p class="product__how">Its analyst, Ania, is a LangGraph agent: a guard screens every question, a ReAct agent answers with 15 read-only analytics tools, and each run is traced in Langfuse.</p>
+          <p class="product__what">Pricing intelligence for Polish fashion brands, with an AI analyst that answers questions over the price history of every variant.</p>
+          <p class="product__how">The analyst, Ania, is a LangGraph agent: a guard screens each question, a ReAct agent answers through 15 read-only analytics tools, and every run is traced in Langfuse so each answer can be audited.</p>
+          <p class="product__figure"><span class="product__num">50+</span><span>brands tracked</span></p>
         </li>
         <li class="product">
           <div class="product-head">
             <img class="app-icon" src="images/apps/legalhub.webp" alt="" width="44" height="44">
             <div>
               <h3>LegalHub</h3>
-              <a href="https://legalhub.al" target="_blank" rel="noopener">legalhub.al <svg class="icon"><use href="#i-arrow"/></svg></a>
+              <p class="product-head__links"><a href="https://legalhub.al" target="_blank" rel="noopener">legalhub.al <svg class="icon"><use href="#i-arrow"/></svg></a></p>
             </div>
-            <p class="product__figure"><span class="product__num">4,684</span><span>articles</span></p>
           </div>
-          <p class="product__what">Albanian law made readable: the Constitution and 14 codes and laws, article by article, a Virtual Lawyer that answers from them, and about 2,000 professionals to hand over to.</p>
-          <p class="product__how">The Virtual Lawyer is a LangGraph graph: a router reads the intent and picks the codes to search, retrieval stays inside those codes, the answer quotes its articles and grades its own grounding, and weak answers go to a lawyer for review. Next is a structure- and time-aware legal graph, so it can tell what an article said on a given date.</p>
+          <p class="product__what">An AI legal assistant for Albanian law, moving to SAT-Graph RAG: structure- and time-aware retrieval over a graph of the law.</p>
+          <p class="product__how">The graph, in development, holds every code, article and dated version, with amendments as events, so an answer can be pinned to a date. Live today: a LangGraph agent that routes each question, quotes its articles and grades its own grounding.</p>
+          <p class="product__figure"><span class="product__num">4,500+</span><span>articles</span></p>
         </li>
         <li class="product">
           <div class="product-head">
             <img class="app-icon" src="images/apps/footbolski.webp" alt="" width="44" height="44">
             <div>
               <h3>Footbolski</h3>
-              <a href="https://footbolski.org" target="_blank" rel="noopener">footbolski.org <svg class="icon"><use href="#i-arrow"/></svg></a>
+              <p class="product-head__links"><a href="https://footbolski.org" target="_blank" rel="noopener">footbolski.org <svg class="icon"><use href="#i-arrow"/></svg></a> <a href="https://github.com/rezart95/footbolski" target="_blank" rel="noopener">Source <svg class="icon"><use href="#i-arrow"/></svg></a></p>
             </div>
           </div>
-          <p class="product__what">Runs a weekly pickup football game in Kraków for about 20 players: waitlist, payments, WhatsApp reminders.</p>
-          <p class="product__how">A model rates the players inside a LangGraph flow, an exhaustive solver builds the fairest teams, and the model explains the split. <a href="https://github.com/rezart95/footbolski" target="_blank" rel="noopener">Source on GitHub</a>.</p>
+          <p class="product__what">Runs a weekly pickup football game in Kraków: waitlist, payments, WhatsApp reminders, and teams split fairly by an agent.</p>
+          <p class="product__how">Inside a LangGraph flow a model rates every player, an exhaustive solver searches every split for the fairest teams, and the model explains the result to the group in plain words, so the teams are settled before anyone argues.</p>
+          <p class="product__figure"><span class="product__num">60+</span><span>users</span></p>
         </li>
         <li class="product">
           <div class="product-head">
             <img class="app-icon" src="images/apps/fiscal-manager.webp" alt="" width="44" height="44">
             <div>
               <h3>Fiscal Manager</h3>
-              <a href="https://fiscalmanager.uk" target="_blank" rel="noopener">fiscalmanager.uk <svg class="icon"><use href="#i-arrow"/></svg></a>
+              <p class="product-head__links"><a href="https://fiscalmanager.uk" target="_blank" rel="noopener">fiscalmanager.uk <svg class="icon"><use href="#i-arrow"/></svg></a></p>
             </div>
           </div>
-          <p class="product__what">Turns a household's bank statements into one reconciled ledger, with analytics and a review queue.</p>
-          <p class="product__how">Categorisation weighs several signals, from rules and merchant matching to web enrichment and batch classification by a model; when two framings of a transaction disagree, a person decides.</p>
+          <p class="product__what">An agentic platform that helps our household make better money decisions, built on one reconciled ledger of every statement.</p>
+          <p class="product__how">In development: an analyst, a forecaster, a planner and a researcher, each given only the tools it needs over MCP, with nothing written without a person's confirmation. Running today: multi-signal categorisation that sends disagreements to review.</p>
+          <p class="product__figure"><span class="product__num">10K+</span><span>transactions</span></p>
         </li>
         <li class="product" id="thesis">
           <div class="product-head">
             <img class="app-icon" src="images/apps/fbgc.webp" alt="" width="44" height="44">
             <div>
               <h3>FBGC</h3>
-              <p class="product-head__meta">My 2019 thesis, rebuilt</p>
+              <p class="product-head__links">My 2019 thesis, rebuilt</p>
             </div>
-            <p class="product__figure"><span class="product__num">367</span><span>participants</span></p>
           </div>
-          <p class="product__what">Can Facebook activity and personality scores predict the gender on a profile? My bachelor thesis in Statistics said yes, at 80.6%. Seven years later I rebuilt it from the raw data of a real study to see how much of that survives an honest look.</p>
-          <p class="product__how">The 2019 R analysis is ported and checked value by value, then set against modern models under repeated nested cross-validation. The 80.6% was 50 of 62 test profiles, against 49 for always guessing one class; the honest signal is a ROC-AUC of 0.757, mostly from Facebook activity. Private by design: pseudonymous IDs, aggregates only.</p>
+          <p class="product__what">My 2019 Statistics thesis asked whether Facebook activity and personality predict the gender on a profile. I rebuilt it from the raw study data.</p>
+          <p class="product__how">The original analysis is ported and checked value by value, then tested with modern models under honest validation. Its 80.6% accuracy shrank to a real but modest signal, a ROC-AUC of 0.757. Private by design.</p>
+          <p class="product__figure"><span class="product__num">367</span><span>participants</span></p>
         </li>
       </ol>
     </section>
@@ -269,7 +271,7 @@
       <div class="wrap close__grid">
         <h2 class="close__title" id="contact-title">Contact</h2>
         <ul class="close__links">
-          <li><a href="mailto:rezart392@gmail.com">Email</a></li>
+          <li><a href="mailto:rezart392@gmail.com">Email <span class="close__addr">rezart392@gmail.com</span></a></li>
           <li><a href="https://www.linkedin.com/in/rezart-abazi/" target="_blank" rel="noopener">LinkedIn <svg class="icon"><use href="#i-arrow"/></svg></a></li>
           <li><a href="https://github.com/rezart95" target="_blank" rel="noopener">GitHub <svg class="icon"><use href="#i-arrow"/></svg></a></li>
           <li><a href="Rezart_Abazi_AI_Engineer.pdf" target="_blank" rel="noopener">CV <svg class="icon"><use href="#i-down"/></svg></a></li>
@@ -278,12 +280,12 @@
       </div>
       <footer class="wrap colophon">
         <span>© 2026 Rezart Abazi</span>
-        <span>Updated November 2026</span>
+        <span>Updated December 2026</span>
       </footer>
     </section>
 
   </main>
 
-  <script src="main.js" defer></script>
+  <script src="main.js?v=9" defer></script>
 </body>
 </html>

@@ -37,15 +37,13 @@ A working engineer who ships production AI: at Motorola Solutions a multi-agent 
 - The **hero leads with the name**, "Rezart Abazi", with "Senior AI Engineer" as a smaller line under it (owner, 2026-12-10, replacing the title-only hero of 2026-11-07). The employer is named first in the experience section.
 
 ### Experience (confirmed)
-1. **Motorola Solutions**, Senior AI Engineer, **Feb 2026 – present**.
-   - Built an AI agent for text-to-SQL serving the whole supply-chain department (about 1,500 people). The agent uses **MCP tools** to query Amazon Redshift and a catalog of table metadata.
-   - Designed and implemented the improved **multi-agent architecture**.
-   - Integrated the agent into **Google Chat** via its SDK so business users can ask questions where they already work.
-   - Evaluation and testing with **Langfuse**.
-   - First 100 days: **14,000+ queries, 800+ unique users, 50,000+ requests**, average answer time about **20 seconds**.
-   - Built an **agentic app for supply-chain risk management**, for better management of high-risk components (owner, 2026-11-24; no further detail or figures yet).
+1. **Motorola Solutions**, official title **Supply Chain AI Engineer**, **Feb 2026 – present**, Kraków. Source of truth since 2026-12-10: `motorola_experience.md` in this folder (local only, git-ignored: it holds internal figures, ticket keys and names that must never be published; read its section 12 before writing anything).
+   - **Falcon**: a production LangGraph text-to-SQL agent for supply chain; MCP tool servers for the data catalog and the warehouse (read-only SQL guard); per-user data access enforced in the data layer; web chat and a Google Chat app he built end to end; Langfuse tracing and evaluation; AWS and Kubernetes delivery; penetration-test fixes, SonarQube and SBOM.
+   - **Leading the routed multi-agent redesign** (in progress): a fast router picks the domains a question needs, one specialist writes the SQL; designed from 2,700+ production traces; A/B evaluation before release; 1,000+ automated tests.
+   - **Supply Compass**: architected a supply-risk web app for planners and leadership, from proof of concept to a private AWS deployment with Okta; adding AI part recaps. (This replaces the 2026-11-24 "agentic app for supply-chain risk management" wording.)
+   - Site figures (owner chose the verified numbers, 2026-12-10): **13,000+ questions Aug–Nov** (sum of the document's monthly breakdown, 13,132; its rounded "15k+" is not supported by that breakdown), **300+ active users**, **190+ merged pull requests**, **1,000+ automated tests**; in production since July 2026. The earlier 14,000+ / 800+ / 50,000+ / ~20 s / "about 1,500 people" are retired (the measured median answer time is longer than 20 s and is internal). The document asks to confirm user and question counts with his manager; the owner chose to publish them.
+   - Never publish: dollar costs, latency or token figures, internal names (including the internal project name), schema or table names, colleague names.
    - Uses AWS and partly GCP at work (detail only, not headline).
-   - The owner will provide more achievements later; claim only what is listed here.
 2. **ALDI Nord** (display name; internally ALDI Tech Hub), AI Engineer, **Dec 2023 – Jan 2026**, Kraków. Customer-care RAG chatbot (Salesforce knowledge base via API, Azure AI Foundry, Databricks Vector Search, OpenAI embeddings); FastAPI service integrating answers into the internal customer-care tool; contributed to the organisation-wide AI strategy and use-case selection; improved the internal A/B testing platform.
 3. **Procter & Gamble**, AI Engineer, Nov 2022 – Dec 2023, Warsaw. Refined dynamic-bidding ML algorithms with the Data Science team across 2,000+ e-commerce campaigns (Amazon, Walmart, Target): 20% cost savings for similar or better share of shelf. Extended data pipelines (SQL, Azure, Argo); Prometheus/Grafana monitoring of scraped-data quality.
 4. **Dyvenia**, Data Engineer, Nov 2021 – Nov 2022, Kraków. SAP-to-Azure Data Lake ingestion (Python, Prefect); PDF extraction with Azure Form Recognizer; geospatial SQL models for marketing campaigns.
@@ -100,7 +98,15 @@ LangGraph · Langfuse · MCP · RAG · Python · FastAPI · Docker · AWS · GCP
 - FashionPricing's analyst is now called **Ania**.
 - **LegalHub** copy describes the live LangGraph graph (router picks intent and codes, code-filtered retrieval, cited answer with a grounding self-grade, weak answers to a lawyer's review queue) and names the structure- and time-aware legal graph (SAT-Graph RAG) as next: on 2026-12-10 it exists only as a learning plan in the repo, not as code. Figure: 4,684 articles (repo README).
 - **FBGC** has no "In preparation" label; its entry is written from the repo README (2019 thesis 80.6% = 50 of 62 vs 49 for one class; honest ROC-AUC 0.757; 367 DPSS participants; privacy by design).
-- The **Motorola section is too long**; the owner will supply a new description from work. Do not rewrite it before then.
+- The **Motorola section is too long**; the owner will supply a new description from work. Do not rewrite it before then. (Done the same day from `motorola_experience.md`: see below.)
+
+### Owner decisions, 2026-12-10 (after the critique)
+- **Cover:** name ~84px, "Senior AI Engineer" ~40px in full ink (400), pitch ~19px; mobile 51 / 28 / 17px. "Senior AI Engineer" stays as the headline; the Motorola block and JSON-LD use the official title, Supply Chain AI Engineer.
+- **Positioning:** the site sells his agentic, RAG and infrastructure (solution-architect) abilities, not the apps. Project copy leads with the agentic architecture; unbuilt parts are named and marked "in development".
+- **Projects** chapter is titled "My projects" (nav: Projects): one ledger row per project, equal copy length (what ~20 words, how ~35-40), and a figure on every row: MiredheLire 1M+ products, FashionPricing 50+ brands, LegalHub 4,500+ articles (4,684 rounded down), Footbolski 60+ users, Fiscal Manager 10K+ transactions, FBGC 367 participants (owner figures for Footbolski and Fiscal Manager).
+- **Fiscal Manager** is presented as an agentic household-finance platform (analyst, forecaster, planner, researcher over MCP, writes need confirmation): **in development**; running today is the reconciled ledger and multi-signal categorisation.
+- **LegalHub** is presented as moving to **SAT-Graph RAG** (structure- and time-aware graph of codes, articles, dated versions, amendments as events): **in development**; the live LangGraph agent routes, quotes and self-grades.
+- The contact row shows the address next to "Email"; tap targets on project links are 44px; the colophon says the month of the last update.
 
 ### Owner decisions, 2026-12-10
 - The ML Thesis placeholder is now **FBGC**, with the project's own punched-card logo, on the site and the profile dock. It has no public URL; keep the `#thesis` anchor.

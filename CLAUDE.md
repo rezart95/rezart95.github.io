@@ -9,21 +9,25 @@ truth lives in `PRODUCT.md`, the visual system in `DESIGN.md`, and the
 direction contract in `.impeccable/surfaces/index-html.md`. Read those before
 changing copy or design. Preview it locally with `python -m http.server 5500`.
 It is also an installable PWA (`manifest.webmanifest`, `icons/`, `sw.js`). The
-service worker serves assets from its cache first, so **bump `VERSION` in
-`sw.js` whenever you change a shipped file**, or installed copies keep the old
-version until a second visit.
+service worker serves images and fonts from its cache first, so **bump `VERSION` in
+`sw.js` whenever you change a shipped file**, and bump the `?v=` on `styles.css`
+and `main.js` (in `index.html` and in `sw.js` `CORE`) whenever those change.
+The page, CSS and JS are fetched network-first, so a deploy never pairs new
+HTML with an old stylesheet (that happened on 2026-12-10).
 
 This file sums up the recent work on the owner's other public surfaces
 (November 2026), so that website changes stay consistent with them.
 
 ## Who he is (confirmed by the owner)
 
-- Title: **Senior AI Engineer**. Current employer: Motorola Solutions, where he
-  designs multi-agent systems. On the GitHub profile, describe that work
-  generically, with no details. The site states what the owner confirmed
-  (`PRODUCT.md`): the supply-chain multi-agent system with its first-100-days
-  figures, and an agentic app for supply-chain risk management (better
-  management of high-risk components; no figures yet).
+- Headline title: **Senior AI Engineer**. Current employer: Motorola Solutions,
+  official title **Supply Chain AI Engineer** (use it in the Motorola block,
+  structured data and the CV; never show a different job title there). On the
+  GitHub profile, describe that work generically, with no details. The site's
+  Motorola copy comes from `motorola_experience.md` (local only, git-ignored:
+  it holds internal figures and names; read its "Do not publish" section first)
+  via `PRODUCT.md`: Falcon, the routed multi-agent redesign, MCP tools, the
+  Google Chat app, Supply Compass, with verified figures.
   At work he uses AWS and partly GCP.
 - Previously at ALDI Tech Hub, where he built internal AI solutions on Azure.
 - Contact: rezart392@gmail.com · LinkedIn https://www.linkedin.com/in/rezart-abazi/ · GitHub https://github.com/rezart95

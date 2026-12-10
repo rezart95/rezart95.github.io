@@ -1,11 +1,12 @@
-// Offline cache for the installed site. Bump VERSION whenever shipped files change.
-const VERSION = 'v8-2026-12-10';
+// Offline cache for the installed site. Bump VERSION whenever shipped files change,
+// together with the ?v= on styles.css and main.js in index.html and in CORE below.
+const VERSION = 'v9-2026-12-10';
 const CACHE = `rezart-${VERSION}`;
 const CORE = [
   './',
   'index.html',
-  'styles.css',
-  'main.js',
+  'styles.css?v=9',
+  'main.js?v=9',
   'favicon.svg',
   'manifest.webmanifest',
   'assets/fonts/Geist.woff2',
@@ -31,8 +32,23 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== self.location.origin) return;
 
-  // The home page: network first so updates show up, cache when offline.
+  // The home page, styles and scripts: network first, so new HTML never pairs
+  // with an old stylesheet after a deploy; the cache is only the offline fallback.
   const scopePath = new URL(self.registration.scope).pathname;
+  if (request.destination === 'style' || request.destination === 'script') {
+    event.respondWith(
+      fetch(request)
+        .then((response) => {
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE).then((cache) => cache.put(request, copy));
+          }
+          return response;
+        })
+        .catch(() => caches.match(request))
+    );
+    return;
+  }
   if (request.mode === 'navigate' && (url.pathname === scopePath || url.pathname === scopePath + 'index.html')) {
     event.respondWith(
       fetch(request)
@@ -46,7 +62,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Everything else: serve from cache, refresh in the background.
+  // Images and fonts: serve from cache, refresh in the background.
   event.respondWith(
     caches.match(request).then((cached) => {
       const network = fetch(request)

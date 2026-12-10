@@ -180,7 +180,7 @@ A cool, near-neutral graphite scale on white, with one warm gold doing all the a
 **Character:** One grotesque family across every role, so hierarchy comes from weight, size and tracking. Light weights at large sizes with tight negative tracking read as print, not as a tech product.
 
 ### Hierarchy
-- **Display** (300, clamp(2.75rem, 6.2vw, 5rem), lh 0.98, -0.04em): the owner's name on the cover only. Under it the role line ("Senior AI Engineer", 400, clamp(1.375rem, 2.3vw, 1.875rem), `ink-2`), then a 72px by 2px gold rule. The name leads and the title follows (owner, 2026-12-10).
+- **Display** (300, clamp(3rem, 6.4vw, 5.25rem), lh 0.98, -0.04em): the owner's name on the cover only. Under it the role line ("Senior AI Engineer", 400, clamp(1.625rem, 2.8vw, 2.5rem), full `ink`), then a 72px by 2px gold rule. The role line is the one documented exception to Light-at-Scale: 400 keeps it from reading as a second display line. Name, role and pitch step at about 2:1 each (84 / 40 / 19px desktop, 51 / 28 / 17px phone). The name leads and the title follows (owner, 2026-12-10).
 - **Figure Lead / Figure** (300, `figure-lead` / `figure`, lh 1, -0.04em, tabular): measured values in the key-figures spread. Product figures use the same voice at clamp(1.625rem, 2.4vw, 2rem).
 - **Headline** (300, `headline`, lh 1.08, -0.035em): chapter titles, sitting on a `rule-strong` rule. The spread title is the same voice at its own clamp (up to 3rem).
 - **Title** (500, 1.1875rem, lh 1.3, -0.015em): row titles in ledgers and the "built" columns. Product names step up to 1.375rem.
@@ -198,7 +198,7 @@ A cool, near-neutral graphite scale on white, with one warm gold doing all the a
 
 ## Layout
 
-A centred column of 1240px plus gutters (`gutter`, clamp 16-48px). Every major block lays out on a 12-column grid with a 1.5rem column gap: cover text on columns 1-7, portrait on 8-12; ledger rows as date 1-2, organisation 3-6, result 7-12; products as a two-column grid of equal entries (head with the figure on the right, then what it is, then how it works), one column below 860px; key figures as a lead figure on 1-6 against a figure list on 7-12. Chapters are separated by `s6`; rows are padded with `s3` and closed by a rule, flush to the rule rather than inset in a box.
+A centred column of 1240px plus gutters (`gutter`, clamp 16-48px). Every major block lays out on a 12-column grid with a 1.5rem column gap: cover text on columns 1-7, portrait on 8-12; ledger rows as date 1-2, organisation 3-6, result 7-12; projects as one ledger row each: head (icon, name, links) on 1-4, what it is and how it works stacked on 5-10, figure on 11-12; a single stacked column below 860px; key figures as a lead figure on 1-6 against a figure list on 7-12. Chapters are separated by `s6`; rows are padded with `s3` and closed by a rule, flush to the rule rather than inset in a box.
 
 Breakpoints: at 1080px the four "built" columns become two; at 860px everything collapses to one column, the masthead nav moves to its own scrolling row, and the spread's vertical divider becomes a horizontal rule; at 560px the cover reorders to title, portrait (4:3), pitch, actions, and actions stretch full width.
 
@@ -234,7 +234,7 @@ A sticky 60px masthead: the name at weight 500 on the left, section links in `in
 Inline links keep the text colour and take a 1px `gold` underline offset 0.22em; link groups use weight 500 and turn `gold-ink` on hover. The contact block is deliberately quiet: one ruled row with a small "Contact" heading, then email, LinkedIn, GitHub and CV all at body size. No headline, no hiring ask, no large email.
 
 ### Ledger Row
-The core table pattern for experience: a 12-column row, `s3` padding, 1px `rule` underneath, no background. Employer logos sit at 44px, greyscale at 72% opacity. Products use the same ruled grammar as a two-column grid: no product is featured over the others (owner, 2026-12-10), each entry opens with its app icon, name and link, and adds a right-aligned figure in the Light figure voice with a 2px gold underline only when a real measurement exists.
+The core table pattern for experience: a 12-column row, `s3` padding, 1px `rule` underneath, no background. Employer logos sit at 44px, greyscale at 72% opacity. Projects use the same ledger grammar, one row each: none is featured over the others (owner, 2026-12-10), every row carries the same copy budget and a right-aligned figure in the Light figure voice with a 2px gold underline.
 
 ### Key-Figures Spread (signature)
 A full-bleed `space` band. The head pairs the employer (the owner-supplied stacked Motorola Solutions logo in its own blue with a white wordmark, then role and dates) against a Light headline, both on `space-rule` top rules. Below, a gold top rule opens the figures table: a period line in `gold` at label size stating the measurement window, a lead figure with a vertical `space-rule` divider, and a ruled list of label-value rows. Plus, approx and unit marks are gold. On entry the numbers settle once: they run from 90% of the real value up to it over 900ms on an exponential ease-out. Under reduced motion, or without JavaScript, they render static at the real value.
