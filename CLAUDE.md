@@ -90,7 +90,9 @@ that kind of line). Show seniority through decisions and results, not adjectives
 
 ## Featured projects: verified facts (checked against each repo, 2026-11-07)
 
-Only claim what is listed here or what the owner confirms. None of these
+Only claim what is listed here or what the owner confirms. On the site, do
+not name models (Haiku, Sonnet, Opus, Claude) in product copy; describe the
+architecture instead (owner, 2026-12-10). None of these
 projects uses AWS or GCP; all are self-hosted on Coolify behind Cloudflare.
 Never attribute AWS or GCP to a project.
 
@@ -121,13 +123,13 @@ Never attribute AWS or GCP to a project.
    B2B competitive pricing intelligence for Polish fashion brands. It tracks 26
    brands with variant-level price history (over 50 per the owner, 2026-11-24;
    the site shows 50+).
-   - AI analyst "Emily": LangGraph with a Haiku input guard and a Sonnet ReAct
+   - AI analyst "Ania" (called Emily until 2026-12-10): LangGraph with a Haiku input guard and a Sonnet ReAct
      agent over 15 read-only analytics tools, traced in Langfuse. Next.js.
    - **No customers claimed.**
 4. **Fiscal Manager** (https://fiscalmanager.uk; private repo
    bank-expense-tracker-ai; called Almanac until 2026-11-24, when it got a new
-   mark: a round robot head whose right eye is a loupe on the euro sign). The
-   site's featured product. Turns a household's
+   mark: a round robot head whose right eye is a loupe on the euro sign). Since
+   2026-12-10 no product is featured on the site. Turns a household's
    bank statements into a reconciled ledger with analytics and a review queue;
    used by a household of two.
    - Categorisation combines several signals: rules, merchant matching,

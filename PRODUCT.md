@@ -34,7 +34,7 @@ A working engineer who ships production AI: at Motorola Solutions a multi-agent 
 ### Identity
 - Name: Rezart Abazi. Title: **Senior AI Engineer**. Based in Kraków, Poland.
 - Contact: rezart392@gmail.com · LinkedIn https://www.linkedin.com/in/rezart-abazi/ · GitHub https://github.com/rezart95
-- The **hero shows the title only**; the employer is named first in the experience section (owner, 2026-11-07).
+- The **hero leads with the name**, "Rezart Abazi", with "Senior AI Engineer" as a smaller line under it (owner, 2026-12-10, replacing the title-only hero of 2026-11-07). The employer is named first in the experience section.
 
 ### Experience (confirmed)
 1. **Motorola Solutions**, Senior AI Engineer, **Feb 2026 – present**.
@@ -93,6 +93,14 @@ LangGraph · Langfuse · MCP · RAG · Python · FastAPI · Docker · AWS · GCP
 - **Statement Lens (My Finances Analyst) is removed** from the site and the profile dock as redundant with Fiscal Manager. Its row is replaced by the **ML Thesis** placeholder (`#thesis`), whose icon is a placeholder mark (a classifier's S-curve between two classes of points) until the project has its own.
 - The cover and meta copy count **five** products.
 - Motorola: the supply-chain risk management app sits under "What I built" as "Also at Motorola"; the key figures belong to the multi-agent system only.
+
+### Owner decisions, 2026-12-10
+- **No featured product.** Fiscal Manager is not the owner's favourite, and the concept phone screen showed nothing agentic, so the featured block and the phone are gone. All products are equal entries in a two-column grid, in the profile dock's order: MiredheLire, FashionPricing, LegalHub, Footbolski, Fiscal Manager, FBGC.
+- **No model names** in product copy (owner, for MiredheLire; applied to every entry for consistency). MiredheLire is "an orchestrated agentic system" that runs everything.
+- FashionPricing's analyst is now called **Ania**.
+- **LegalHub** copy describes the live LangGraph graph (router picks intent and codes, code-filtered retrieval, cited answer with a grounding self-grade, weak answers to a lawyer's review queue) and names the structure- and time-aware legal graph (SAT-Graph RAG) as next: on 2026-12-10 it exists only as a learning plan in the repo, not as code. Figure: 4,684 articles (repo README).
+- **FBGC** has no "In preparation" label; its entry is written from the repo README (2019 thesis 80.6% = 50 of 62 vs 49 for one class; honest ROC-AUC 0.757; 367 DPSS participants; privacy by design).
+- The **Motorola section is too long**; the owner will supply a new description from work. Do not rewrite it before then.
 
 ### Owner decisions, 2026-12-10
 - The ML Thesis placeholder is now **FBGC**, with the project's own punched-card logo, on the site and the profile dock. It has no public URL; keep the `#thesis` anchor.

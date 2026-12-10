@@ -62,7 +62,8 @@
     <!-- Cover -->
     <section class="cover wrap" id="top" aria-labelledby="cover-title">
       <div class="cover__text">
-        <h1 class="cover__title" id="cover-title">Senior AI&nbsp;Engineer</h1>
+        <h1 class="cover__title" id="cover-title">Rezart Abazi</h1>
+        <p class="cover__role">Senior AI Engineer</p>
         <p class="cover__pitch">I build multi-agent and RAG systems that hold up in front of real users: at work for an entire supply-chain department, after hours for five products I run myself.</p>
         <div class="cover__actions">
           <a class="btn btn--solid" href="mailto:rezart392@gmail.com">Email me</a>
@@ -71,7 +72,7 @@
       </div>
       <figure class="cover__figure">
         <img src="images/portrait.webp" width="927" height="1068" alt="Rezart Abazi, smiling, in a blue sweater at the Data Science Summit">
-        <figcaption><span class="cover__who">Rezart Abazi</span><span>Kraków, Poland</span></figcaption>
+        <figcaption>Kraków, Poland</figcaption>
       </figure>
     </section>
 
@@ -189,122 +190,76 @@
     <section class="chapter wrap" id="products" aria-labelledby="products-title">
       <h2 class="chapter__title" id="products-title">Products I build and run myself</h2>
 
-      <article class="feature" aria-labelledby="p-fiscal">
-        <div class="feature__text">
-          <div class="product-head">
-            <img class="app-icon" src="images/apps/fiscal-manager.webp" alt="" width="48" height="48">
-            <div>
-              <h3 id="p-fiscal">Fiscal Manager</h3>
-              <p class="product-head__meta">Household finance · used by a household of two · agents in development</p>
-            </div>
-          </div>
-          <p>Fiscal Manager already turns bank statements into a reconciled ledger. Categorisation weighs several signals, from merchant matching and web enrichment to Claude batch classification, and a two-framing consensus sends every disagreement to a person.</p>
-          <p>Next, it becomes a multi-agent system that runs our household finances. Each agent gets only the tools it needs, served over MCP, and nothing is written without a person confirming it.</p>
-
-          <dl class="agents">
-            <div><dt>Analyst</dt><dd>Answers from the household ledger through 15 read-only tools.</dd></div>
-            <div><dt>Forecaster</dt><dd>Projects income and spending from the monthly series.</dd></div>
-            <div><dt>Planner</dt><dd>Turns a goal, like a house deposit, into a savings plan and tracks it.</dd></div>
-            <div><dt>Researcher</dt><dd>Checks live mortgage rates on the web.</dd></div>
-          </dl>
-
-          <p class="links">
-            <a href="https://fiscalmanager.uk" target="_blank" rel="noopener">fiscalmanager.uk <svg class="icon"><use href="#i-arrow"/></svg></a>
-          </p>
-        </div>
-
-        <figure class="feature__shot">
-          <div class="phone" role="img" aria-label="Concept of the Fiscal Manager assistant on a phone. Asked whether the household can afford a flat by 2029, four agents report their steps and the answer proposes a savings goal that waits for confirmation.">
-            <div class="am" aria-hidden="true">
-              <div class="am__top"><span class="am__brand">Fiscal Manager</span><span class="am__scope">Household</span></div>
-              <p class="am__q">Can we afford a flat by 2029?</p>
-              <ol class="am__trace">
-                <li><b>Analyst</b> read four years of the ledger</li>
-                <li><b>Forecaster</b> projected income and spending</li>
-                <li><b>Researcher</b> checked current mortgage rates</li>
-                <li><b>Planner</b> drafted a savings plan</li>
-              </ol>
-              <div class="am__answer">
-                <p>At your current pace, the 120,000&nbsp;PLN deposit is ready in <b>March 2029</b>.</p>
-                <p>Moving 600&nbsp;PLN a month from dining out brings it to <b>October 2028</b>.</p>
-                <div class="am__progress"><span style="--p: 0.38"></span></div>
-                <p class="am__progress-label"><span>45,600 PLN saved</span><span>38%</span></p>
-                <div class="am__confirm"><span class="am__btn">Save as goal</span><span class="am__note">Waits for your confirmation</span></div>
-              </div>
-              <div class="am__input">Ask about your money</div>
-            </div>
-          </div>
-          <figcaption>Concept screen, illustrative figures</figcaption>
-        </figure>
-      </article>
-
       <ol class="products">
         <li class="product">
           <div class="product-head">
-            <img class="app-icon" src="images/apps/miredhelire.webp" alt="" width="40" height="40">
+            <img class="app-icon" src="images/apps/miredhelire.webp" alt="" width="44" height="44">
             <div>
               <h3>MiredheLire</h3>
               <a href="https://miredhelire.al" target="_blank" rel="noopener">miredhelire.al <svg class="icon"><use href="#i-arrow"/></svg></a>
             </div>
+            <p class="product__figure"><span class="product__num">1M+</span><span>products</span></p>
           </div>
-          <div class="product__body">
-            <p class="product__what">Price comparison for Albania. It scrapes shops and groups their offers into canonical products.</p>
-            <p class="product__how">A pipeline of specialised Claude agents: Haiku extracts identity, a Sonnet agent on the Claude Agent SDK resolves it with MCP tools, Sonnet places the category. Deterministic checks on every verdict, a cost ledger with budgets, and an Opus repair agent that opens code-fix PRs, built and waiting to deploy.</p>
-          </div>
-          <p class="product__figure"><span class="product__num">1M+</span><span>products</span></p>
+          <p class="product__what">Price comparison for Albania: it scrapes the shops and groups every offer into one canonical product.</p>
+          <p class="product__how">An orchestrated agentic system runs it end to end: agents identify each offer, match it to its product and file it in the right category, with deterministic checks on every verdict and a budget on every run.</p>
         </li>
         <li class="product">
           <div class="product-head">
-            <img class="app-icon" src="images/apps/fashionpricing.webp" alt="" width="40" height="40">
+            <img class="app-icon" src="images/apps/fashionpricing.webp" alt="" width="44" height="44">
             <div>
               <h3>FashionPricing</h3>
               <a href="https://fashionpricing.com" target="_blank" rel="noopener">fashionpricing.com <svg class="icon"><use href="#i-arrow"/></svg></a>
             </div>
+            <p class="product__figure"><span class="product__num">50+</span><span>brands tracked</span></p>
           </div>
-          <div class="product__body">
-            <p class="product__what">Competitive pricing intelligence for Polish fashion brands, with variant-level price history.</p>
-            <p class="product__how">Its analyst, Emily, is a LangGraph agent: a Haiku guard screens each question, a Sonnet ReAct agent answers with 15 read-only analytics tools, and every run is traced in Langfuse.</p>
-          </div>
-          <p class="product__figure"><span class="product__num">50+</span><span>brands tracked</span></p>
+          <p class="product__what">Competitive pricing intelligence for Polish fashion brands, with price history down to each variant.</p>
+          <p class="product__how">Its analyst, Ania, is a LangGraph agent: a guard screens every question, a ReAct agent answers with 15 read-only analytics tools, and each run is traced in Langfuse.</p>
         </li>
         <li class="product">
           <div class="product-head">
-            <img class="app-icon" src="images/apps/legalhub.webp" alt="" width="40" height="40">
+            <img class="app-icon" src="images/apps/legalhub.webp" alt="" width="44" height="44">
             <div>
               <h3>LegalHub</h3>
               <a href="https://legalhub.al" target="_blank" rel="noopener">legalhub.al <svg class="icon"><use href="#i-arrow"/></svg></a>
             </div>
+            <p class="product__figure"><span class="product__num">4,684</span><span>articles</span></p>
           </div>
-          <div class="product__body">
-            <p class="product__what">A legal assistant for Albania that answers from the country's legislation.</p>
-            <p class="product__how">LangGraph RAG with spatial and temporal awareness: retrieval knows where a rule applies and when it was in force, not only which passage matches the words.</p>
-          </div>
+          <p class="product__what">Albanian law made readable: the Constitution and 14 codes and laws, article by article, a Virtual Lawyer that answers from them, and about 2,000 professionals to hand over to.</p>
+          <p class="product__how">The Virtual Lawyer is a LangGraph graph: a router reads the intent and picks the codes to search, retrieval stays inside those codes, the answer quotes its articles and grades its own grounding, and weak answers go to a lawyer for review. Next is a structure- and time-aware legal graph, so it can tell what an article said on a given date.</p>
         </li>
         <li class="product">
           <div class="product-head">
-            <img class="app-icon" src="images/apps/footbolski.webp" alt="" width="40" height="40">
+            <img class="app-icon" src="images/apps/footbolski.webp" alt="" width="44" height="44">
             <div>
               <h3>Footbolski</h3>
               <a href="https://footbolski.org" target="_blank" rel="noopener">footbolski.org <svg class="icon"><use href="#i-arrow"/></svg></a>
             </div>
           </div>
-          <div class="product__body">
-            <p class="product__what">Runs a weekly pickup football game in Kraków for about 20 players: waitlist, payments, WhatsApp reminders.</p>
-            <p class="product__how">Claude rates the players inside a LangGraph flow, an exhaustive solver builds the teams, and Claude explains the split. <a href="https://github.com/rezart95/footbolski" target="_blank" rel="noopener">Source on GitHub</a>.</p>
+          <p class="product__what">Runs a weekly pickup football game in Kraków for about 20 players: waitlist, payments, WhatsApp reminders.</p>
+          <p class="product__how">A model rates the players inside a LangGraph flow, an exhaustive solver builds the fairest teams, and the model explains the split. <a href="https://github.com/rezart95/footbolski" target="_blank" rel="noopener">Source on GitHub</a>.</p>
+        </li>
+        <li class="product">
+          <div class="product-head">
+            <img class="app-icon" src="images/apps/fiscal-manager.webp" alt="" width="44" height="44">
+            <div>
+              <h3>Fiscal Manager</h3>
+              <a href="https://fiscalmanager.uk" target="_blank" rel="noopener">fiscalmanager.uk <svg class="icon"><use href="#i-arrow"/></svg></a>
+            </div>
           </div>
+          <p class="product__what">Turns a household's bank statements into one reconciled ledger, with analytics and a review queue.</p>
+          <p class="product__how">Categorisation weighs several signals, from rules and merchant matching to web enrichment and batch classification by a model; when two framings of a transaction disagree, a person decides.</p>
         </li>
         <li class="product" id="thesis">
           <div class="product-head">
-            <img class="app-icon" src="images/apps/fbgc.webp" alt="" width="40" height="40">
+            <img class="app-icon" src="images/apps/fbgc.webp" alt="" width="44" height="44">
             <div>
               <h3>FBGC</h3>
-              <p class="product-head__meta">In preparation</p>
+              <p class="product-head__meta">My 2019 thesis, rebuilt</p>
             </div>
+            <p class="product__figure"><span class="product__num">367</span><span>participants</span></p>
           </div>
-          <div class="product__body">
-            <p class="product__what">A remake of my 2019 bachelor thesis in Statistics: can Facebook activity and personality scores predict the gender on a profile?</p>
-            <p class="product__how">The write-up will be published here when it is ready.</p>
-          </div>
+          <p class="product__what">Can Facebook activity and personality scores predict the gender on a profile? My bachelor thesis in Statistics said yes, at 80.6%. Seven years later I rebuilt it from the raw data of a real study to see how much of that survives an honest look.</p>
+          <p class="product__how">The 2019 R analysis is ported and checked value by value, then set against modern models under repeated nested cross-validation. The 80.6% was 50 of 62 test profiles, against 49 for always guessing one class; the honest signal is a ROC-AUC of 0.757, mostly from Facebook activity. Private by design: pseudonymous IDs, aggregates only.</p>
         </li>
       </ol>
     </section>

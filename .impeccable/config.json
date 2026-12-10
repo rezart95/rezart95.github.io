@@ -17,6 +17,15 @@
         ],
         "createdAt": "2026-11-07T22:37:32.204Z",
         "reason": "finish reviewer verified against screenshots: ruled table rows (.ledger__row, .product, .figure, .spread) have padding-block; flush-to-rule is the annual-report grammar"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-10T19:39:49.083Z",
+        "reason": "Measured sizes step clearly: name 5rem, chapter titles 3.25rem, role 1.875rem, product names 1.375rem, body 1-1.0625rem; finding persisted after the phone mock it was first blamed on was removed (2026-12-10)"
       }
     ]
   }
