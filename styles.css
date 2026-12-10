@@ -111,14 +111,6 @@ html { scrollbar-color: #C7CBD3 var(--paper); }
 .cover__role::after {
   content: ""; display: block; width: 72px; height: 2px; background: var(--gold); margin-top: clamp(1.5rem, 3vw, 2.25rem);
 }
-.cover__pitch {
-  margin-top: clamp(1.25rem, 2.5vw, 1.75rem);
-  font-size: clamp(1.0625rem, 1.3vw, 1.25rem);
-  line-height: 1.55;
-  color: var(--ink-2);
-  max-width: 34ch;
-  text-wrap: pretty;
-}
 .cover__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: var(--s4); }
 
 .btn {
@@ -328,7 +320,6 @@ html { scrollbar-color: #C7CBD3 var(--paper); }
   .cover__title { order: 2; }
   .cover__figure { order: 3; max-width: none; }
   .cover__figure img { aspect-ratio: 4 / 3; object-position: 50% 22%; }
-  .cover__pitch { order: 4; margin-top: 0; font-size: 1.0625rem; }
   .cover__actions { order: 5; margin-top: 0; }
   .cover__actions .btn { flex: 1 1 auto; justify-content: center; }
   .decisions { grid-template-columns: 1fr; }
