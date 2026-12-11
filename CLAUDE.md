@@ -3,7 +3,9 @@
 Personal website of Rezart Abazi, served by GitHub Pages at https://rezart95.github.io/.
 Since November 2026 it is a hand-written static page with no build step:
 `index.html`, `styles.css`, `main.js`, `favicon.svg`, self-hosted Geist in
-`assets/fonts/`, images in `images/`, and the CV `Rezart_Abazi_AI_Engineer.pdf`.
+`assets/fonts/`, images in `images/`, and the CV `Rezart_Abazi_AI_Engineer.pdf`, which is
+generated from `cv/cv.html` with headless Chrome (see README; keep it to two A4 pages and
+never put internal names from `motorola_experience.md` in it).
 It was redesigned with Impeccable as a Swiss-grid "annual report" page. Product
 truth lives in `PRODUCT.md`, the visual system in `DESIGN.md`, and the
 direction contract in `.impeccable/surfaces/index-html.md`. Read those before

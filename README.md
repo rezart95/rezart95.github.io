@@ -39,6 +39,18 @@ Then open http://localhost:5500.
 - Pushing to `main` deploys the site.
 - Copy and design decisions are recorded in `PRODUCT.md` and `DESIGN.md`.
 
+## The CV
+
+`Rezart_Abazi_AI_Engineer.pdf` is generated from `cv/cv.html` (A4, two pages, Geist).
+Edit the HTML, then export it with Chrome:
+
+```sh
+chrome --headless=new --no-pdf-header-footer --print-to-pdf=Rezart_Abazi_AI_Engineer.pdf cv/cv.html
+```
+
+On Windows, `chrome` is `"C:/Program Files/Google/Chrome/Application/chrome.exe"`, and the
+page is opened as `file:///C:/.../cv/cv.html`.
+
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/rezart-abazi/) ·

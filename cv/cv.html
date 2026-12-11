@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Rezart Abazi · Senior AI Engineer · CV</title>
+  <meta name="robots" content="noindex">
+  <style>
+    @font-face { font-family: "Geist"; src: url("../assets/fonts/Geist.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
+    @page { size: A4; margin: 17mm 18mm 16mm; }
+    :root { --ink: #111318; --ink-2: #3A3F4B; --muted: #5E6472; --rule: #E3E5EA; --gold: #D2B072; --gold-ink: #8C6A2E; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    body { font-family: "Geist", system-ui, sans-serif; font-size: 9.6pt; line-height: 1.55; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+    a { color: inherit; text-decoration: none; }
+
+    .name { font-size: 26pt; font-weight: 300; letter-spacing: -0.035em; line-height: 1; color: var(--ink); }
+    .role { margin-top: 2mm; font-size: 12.5pt; color: var(--ink); letter-spacing: -0.01em; }
+    .rule { width: 18mm; height: 0.6mm; background: var(--gold); margin: 3.5mm 0 3mm; }
+    .contact { display: flex; gap: 0 3mm; font-size: 8.9pt; color: var(--muted); white-space: nowrap; }
+    .contact span + span::before { content: "·"; margin-right: 3mm; color: #B9BEC8; }
+    .contact a { color: var(--ink-2); }
+
+    .section { display: grid; grid-template-columns: 27mm 1fr; column-gap: 6mm; margin-top: 6mm; padding-top: 3.2mm; border-top: 0.25mm solid var(--ink); }
+    .section > h2 { font-size: 9pt; font-weight: 500; color: var(--ink); }
+
+    .job { break-inside: avoid; }
+    .job + .job { margin-top: 4.5mm; }
+    .job__top { display: flex; justify-content: space-between; align-items: baseline; gap: 4mm; }
+    .job__title { font-size: 10.4pt; font-weight: 500; color: var(--ink); letter-spacing: -0.01em; }
+    .job__title span { font-weight: 400; color: var(--ink-2); }
+    .job__when { font-size: 8.9pt; color: var(--muted); white-space: nowrap; }
+    ul { list-style: none; margin-top: 1.8mm; display: grid; gap: 1.4mm; }
+    li { position: relative; padding-left: 4mm; }
+    li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 1.5mm; height: 0.25mm; background: var(--gold-ink); }
+
+    .project { break-inside: avoid; }
+    .project + .project { margin-top: 3.6mm; }
+    .project__top { display: flex; gap: 2.6mm; align-items: baseline; }
+    .project__name { font-size: 10.2pt; font-weight: 500; color: var(--ink); }
+    .project__url { font-size: 8.9pt; color: var(--muted); }
+    .project p { margin-top: 0.8mm; }
+    .stack { display: block; margin-top: 0.6mm; font-size: 8.7pt; color: var(--muted); }
+
+    .rows { display: grid; gap: 1.6mm; }
+    .row { display: grid; grid-template-columns: 30mm 1fr; column-gap: 5mm; }
+    .row dt { color: var(--muted); }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1 class="name">Rezart Abazi</h1>
+    <p class="role">Senior AI Engineer</p>
+    <div class="rule"></div>
+    <p class="contact">
+      <span>Kraków, Poland</span>
+      <span><a href="mailto:rezart392@gmail.com">rezart392@gmail.com</a></span>
+      <span>+48 792 435 709</span>
+      <span><a href="https://www.linkedin.com/in/rezart-abazi/">LinkedIn</a></span>
+      <span><a href="https://github.com/rezart95">GitHub</a></span>
+      <span><a href="https://rezart95.github.io/">Portfolio</a></span>
+    </p>
+  </header>
+
+  <section class="section">
+    <h2>Experience</h2>
+    <div>
+      <article class="job">
+        <div class="job__top">
+          <h3 class="job__title">Supply Chain AI Engineer <span>· Motorola Solutions, Kraków</span></h3>
+          <p class="job__when">Feb 2026 – present</p>
+        </div>
+        <ul>
+          <li>Built and shipped a LangGraph text-to-SQL agent on AWS Bedrock that answers supply-chain questions from the company's data warehouse. It now has 900+ active users and has answered 18,000+ questions.</li>
+          <li>Leading its redesign into a routed multi-agent system, based on 2,700+ production traces and checked with 1,000+ automated tests and an A/B evaluation before release.</li>
+          <li>Built the Google Chat app end to end, and the MCP servers that give the agent access to the data catalog and the warehouse.</li>
+          <li>Designed a supply-risk platform that combines several data sources and uses agents to recommend what to do when a component's supply becomes critical.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job__top">
+          <h3 class="job__title">AI Engineer <span>· ALDI Nord, Kraków</span></h3>
+          <p class="job__when">Dec 2023 – Jan 2026</p>
+        </div>
+        <ul>
+          <li>Built a RAG chatbot for the customer-care team on Azure AI Foundry, Databricks Vector Search and OpenAI embeddings, answering from the Salesforce knowledge base.</li>
+          <li>Built the FastAPI service that brings the chatbot's answers into the team's internal tool.</li>
+          <li>Contributed to the company's AI strategy and improved the internal A/B testing platform.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job__top">
+          <h3 class="job__title">AI Engineer <span>· Procter &amp; Gamble, Warsaw</span></h3>
+          <p class="job__when">Nov 2022 – Dec 2023</p>
+        </div>
+        <ul>
+          <li>Improved the dynamic-bidding models for 2,000+ e-commerce campaigns on Amazon, Walmart and Target, cutting costs by 20% with the same or better share of shelf.</li>
+          <li>Extended the data pipelines with SQL, Azure and Argo, and monitored data quality with Prometheus and Grafana.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job__top">
+          <h3 class="job__title">Data Engineer <span>· Dyvenia, Kraków</span></h3>
+          <p class="job__when">Nov 2021 – Nov 2022</p>
+        </div>
+        <ul>
+          <li>Built Python and Prefect pipelines from SAP into Azure Data Lake, and PDF extraction with Azure Form Recognizer.</li>
+          <li>Designed geospatial SQL models for marketing campaigns across Northern and Southern Europe.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job__top">
+          <h3 class="job__title">Data Analyst, Middle Office <span>· Citi, Warsaw</span></h3>
+          <p class="job__when">Dec 2020 – Nov 2021</p>
+        </div>
+        <ul>
+          <li>Settled mutual and hedge fund orders using SQL Server, and automated the team's daily Excel reporting with Python.</li>
+        </ul>
+      </article>
+
+      <article class="job">
+        <div class="job__top">
+          <h3 class="job__title">Data Scientist, research <span>· University of Padova</span></h3>
+          <p class="job__when">Nov 2018 – Jul 2019</p>
+        </div>
+        <ul>
+          <li>With the psychology department, built a model in R that predicts gender from students' Facebook activity.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Projects</h2>
+    <div>
+      <article class="project">
+        <div class="project__top"><h3 class="project__name">MiredheLire</h3><a class="project__url" href="https://miredhelire.al">miredhelire.al</a></div>
+        <p>Price comparison for Albania with 1M+ products, run by a multi-agent system that identifies, matches and categorises every offer.</p>
+        <span class="stack">Claude Agent SDK, MCP, Redis, Next.js</span>
+      </article>
+      <article class="project">
+        <div class="project__top"><h3 class="project__name">FashionPricing</h3><a class="project__url" href="https://fashionpricing.com">fashionpricing.com</a></div>
+        <p>Price tracking for 50+ Polish fashion brands, with an AI analyst built as a LangGraph agent on 15 read-only analytics tools.</p>
+        <span class="stack">LangGraph, Langfuse, Next.js</span>
+      </article>
+      <article class="project">
+        <div class="project__top"><h3 class="project__name">LegalHub</h3><a class="project__url" href="https://legalhub.al">legalhub.al</a></div>
+        <p>AI legal assistant for Albanian law that answers with citations from 4,500+ articles. A SAT-Graph RAG layer is in development.</p>
+        <span class="stack">LangGraph, FastAPI, PostgreSQL, Qdrant</span>
+      </article>
+      <article class="project">
+        <div class="project__top"><h3 class="project__name">Fiscal Manager</h3><a class="project__url" href="https://fiscalmanager.uk">fiscalmanager.uk</a></div>
+        <p>Household finance platform on a ledger of 10K+ transactions. A multi-agent layer for analysis, forecasting and planning is in development.</p>
+        <span class="stack">FastAPI, PostgreSQL, MCP</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Skills</h2>
+    <dl class="rows">
+      <div class="row"><dt>AI</dt><dd>LangGraph, LangChain, multi-agent systems, RAG, MCP, LLM evaluation, Langfuse</dd></div>
+      <div class="row"><dt>Platforms</dt><dd>AWS Bedrock, Azure AI Foundry, Databricks</dd></div>
+      <div class="row"><dt>Engineering</dt><dd>Python, FastAPI, SQL, PostgreSQL, PySpark, Docker, Kubernetes</dd></div>
+      <div class="row"><dt>Cloud</dt><dd>AWS, Azure, GCP</dd></div>
+      <div class="row"><dt>Certifications</dt><dd>Azure AI Fundamentals (AI-900), Azure Data Fundamentals (DP-900), AIE University</dd></div>
+    </dl>
+  </section>
+
+  <section class="section">
+    <h2>Education</h2>
+    <dl class="rows">
+      <div class="row"><dt>MSc Data Science</dt><dd>University of Warsaw</dd></div>
+      <div class="row"><dt>BSc Statistics</dt><dd>University of Padova</dd></div>
+    </dl>
+  </section>
+
+  <section class="section">
+    <h2>Other</h2>
+    <dl class="rows">
+      <div class="row"><dt>Languages</dt><dd>English, Italian, Albanian</dd></div>
+      <div class="row"><dt>Interests</dt><dd>Geopolitics and international relations, collecting old money</dd></div>
+    </dl>
+  </section>
+
+</body>
+</html>
