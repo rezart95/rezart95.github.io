@@ -100,6 +100,9 @@ LangGraph · Langfuse · MCP · RAG · Python · FastAPI · Docker · AWS · GCP
 - **FBGC** has no "In preparation" label; its entry is written from the repo README (2019 thesis 80.6% = 50 of 62 vs 49 for one class; honest ROC-AUC 0.757; 367 DPSS participants; privacy by design).
 - The **Motorola section is too long**; the owner will supply a new description from work. Do not rewrite it before then. (Done the same day from `motorola_experience.md`: see below.)
 
+### Owner decisions, 2026-12-11
+- The cover's empty top-left holds an animated **orbit diagram** of an agentic system (orchestrator; agents, RAG, MCP tools, memory, evals, guardrails), chosen by the owner from three Gemini mock-ups (option B, "more modern and less targeted to one workplace"). Generic: no employer systems or internal names. Generated mock-ups were references only; the shipped diagram is code.
+
 ### Owner decisions, 2026-12-10 (after the critique)
 - **Cover:** name ~84px, "Senior AI Engineer" ~40px in full ink (400), pitch ~19px; mobile 51 / 28 / 17px. "Senior AI Engineer" stays as the headline; the Motorola block and JSON-LD use the official title, Supply Chain AI Engineer.
 - **Positioning:** the site sells his agentic, RAG and infrastructure (solution-architect) abilities, not the apps. Project copy leads with the agentic architecture; unbuilt parts are named and marked "in development".

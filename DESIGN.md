@@ -131,7 +131,7 @@ components:
 
 The career is typeset like a company's annual report: a cover, a dark key-figures spread, then chapters set as ruled tables on a strict 12-column grid. Authority comes from alignment, hairline rules and real numbers, never from decoration. The page is bright white stock with graphite ink, one gold, and one flat deep-space spread that ties the site to the owner's GitHub banner.
 
-Density is editorial rather than dashboard: generous vertical chapters (up to 8.5rem apart), tight internal rhythm, and every row closed by a rule instead of enclosed in a box. Type does the hierarchy: Geist Light at display scale, Medium for row titles, Regular for reading text. Motion is almost absent; the one signature is that the measured figures settle, once.
+Density is editorial rather than dashboard: generous vertical chapters (up to 8.5rem apart), tight internal rhythm, and every row closed by a rule instead of enclosed in a box. Type does the hierarchy: Geist Light at display scale, Medium for row titles, Regular for reading text. Motion is almost absent: the measured figures settle once, and the cover orbit drifts slowly (owner, 2026-12-11).
 
 The world refuses the dev-portfolio default: no dark gradient hero, no cards, no skill bars, no monospace, no pill buttons.
 
@@ -140,7 +140,7 @@ The world refuses the dev-portfolio default: no dark gradient hero, no cards, no
 - 12-column grid with rules in place of containers.
 - Geist only, Light at display scale, tabular numerals on every figure and date.
 - Squared interface chrome; rounding only on objects that are round in reality.
-- Motion reserved for measured data; everything else is still except hover colour.
+- Motion reserved for measured data and the cover orbit; everything else is still except hover colour.
 
 ## Colors
 
@@ -239,6 +239,10 @@ The core table pattern for experience: a 12-column row, `s3` padding, 1px `rule`
 ### Key-Figures Spread (signature)
 A full-bleed `space` band. The head pairs the employer (the owner-supplied stacked Motorola Solutions logo in its own blue with a white wordmark, then role and dates) against a Light headline, both on `space-rule` top rules. Below, a gold top rule opens the figures table: a period line in `gold` at label size stating the measurement window, a lead figure with a vertical `space-rule` divider, and a ruled list of label-value rows. Plus, approx and unit marks are gold. On entry the numbers settle once: they run from 90% of the real value up to it over 900ms on an exponential ease-out. Under reduced motion, or without JavaScript, they render static at the real value.
 
+### Cover Orbit
+
+Fills the cover's top-left, level with the photo, above the name (owner chose mock-up B on 2026-12-11; it echoes the GitHub banner's orbit motif in the light stock). The GitHub banner's orbit system (`rezart95/tools/banner/generate.py`) ported to the light stock and drawn live in `main.js`: an instrument ring (a tick every 3°, a long one every 30°), three tilted orbits (tilts -12°, 13°, -6°) whose far halves sit faint behind the core and near halves stronger in front of it, ten satellites carrying the banner's keywords (AGENTS in gold; MCP, EVALS, GUARDRAILS, RAG, TOOLS, FINE-TUNING, MEMORY, CONTEXT, EMBEDDINGS) that grow, brighten and gain a halo on the near side, and at the core a 3D neural network (layers 3-6-6-3) in gold spinning on its flow axis with a pulse passing through its layers. Labels are Geist 12px uppercase with 0.14em tracking (the banner's Geist Mono is not used: the site has no monospace). Satellites take 80 / 54 / 34 s per turn; the network turns 120° every 15 s; everything runs only while in view and is a still frame under reduced motion. Max 500px wide (400px at 1080px and below), hidden below 860px.
+
 ### Comparison Chart (retired)
 
 No comparison chart ships since 2026-11-08 (the owner removed the Footbolski chart). The `bar-neutral` and `chart-track` tokens stay reserved for a future data chart, which would follow the same grammar: ruled rows, tabular values, the winning value in `gold-ink`.
@@ -259,5 +263,5 @@ No comparison chart ships since 2026-11-08 (the owner removed the Footbolski cha
 - **Don't** round interface elements or use pill buttons; radius is for app icons and device frames.
 - **Don't** use colour gradients. The flat Deep Space spread stays flat (solid-colour gradients used as rule lines are fine).
 - **Don't** use monospace type anywhere.
-- **Don't** animate anything except measured data entering view and hover colour.
+- **Don't** animate anything except measured data entering view, the slow cover orbit, and hover colour.
 - **Don't** introduce a second accent hue.
