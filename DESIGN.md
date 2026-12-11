@@ -243,6 +243,10 @@ A full-bleed `space` band. The head pairs the employer (the owner-supplied stack
 
 Fills the cover's top-left, level with the photo, above the name (owner chose mock-up B on 2026-12-11; it echoes the GitHub banner's orbit motif in the light stock). The GitHub banner's orbit system (`rezart95/tools/banner/generate.py`) ported to the light stock and drawn live in `main.js`: an instrument ring (a tick every 3°, a long one every 30°), three tilted orbits (tilts -12°, 13°, -6°) whose far halves sit faint behind the core and near halves stronger in front of it, ten satellites carrying the banner's keywords (AGENTS in gold; MCP, EVALS, GUARDRAILS, RAG, TOOLS, FINE-TUNING, MEMORY, CONTEXT, EMBEDDINGS) that grow, brighten and gain a halo on the near side, and at the core a 3D neural network (layers 3-6-6-3) in gold spinning on its flow axis with a pulse passing through its layers. Labels are Geist 12px uppercase with 0.14em tracking (the banner's Geist Mono is not used: the site has no monospace). Satellites take 80 / 54 / 34 s per turn; the network turns 120° every 15 s; everything runs only while in view and is a still frame under reduced motion. Max 500px wide (400px at 1080px and below), hidden below 860px.
 
+### CV Viewer
+
+Both CV links open a native `<dialog>` (920px wide, 94vh; full screen on phones) instead of leaving the page: a bar with "Rezart Abazi · CV", a quiet "Open PDF" link, a solid Download button (`download="Rezart_Abazi_CV.pdf"`) and a square Close button, over the two pages drawn to canvas by pdf.js on `paper-2`, each page white with a 1px `rule` border. pdf.js (`assets/vendor/pdfjs/`, Apache-2.0) loads only on first open; Esc, Close and a backdrop click close it; without the dialog API, or with a modifier-click, the links open the PDF as before.
+
 ### Comparison Chart (retired)
 
 No comparison chart ships since 2026-11-08 (the owner removed the Footbolski chart). The `bar-neutral` and `chart-track` tokens stay reserved for a future data chart, which would follow the same grammar: ruled rows, tabular values, the winning value in `gold-ink`.

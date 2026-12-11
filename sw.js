@@ -1,12 +1,12 @@
 // Offline cache for the installed site. Bump VERSION whenever shipped files change,
 // together with the ?v= on styles.css and main.js in index.html and in CORE below.
-const VERSION = 'v18-2026-12-11';
+const VERSION = 'v19-2026-12-11';
 const CACHE = `rezart-${VERSION}`;
 const CORE = [
   './',
   'index.html',
-  'styles.css?v=18',
-  'main.js?v=18',
+  'styles.css?v=19',
+  'main.js?v=19',
   'favicon.svg',
   'manifest.webmanifest',
   'assets/fonts/Geist.woff2',

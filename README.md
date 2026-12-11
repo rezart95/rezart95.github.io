@@ -22,6 +22,7 @@ It is also an installable PWA: add it to a phone's home screen and it works offl
 - HTML, CSS and a little vanilla JavaScript, served as-is by GitHub Pages.
 - Geist, self-hosted in `assets/fonts/`.
 - `manifest.webmanifest`, `icons/` and a service worker (`sw.js`) for the PWA.
+- [pdf.js](https://github.com/mozilla/pdf.js) 4.10.38 in `assets/vendor/pdfjs/` (Apache-2.0) for the in-page CV viewer, loaded only when it opens.
 
 ## Run it locally
 

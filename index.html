@@ -20,7 +20,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="preload" href="assets/fonts/Geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=18">
+  <link rel="stylesheet" href="styles.css?v=19">
   <script>document.documentElement.classList.add('js')</script>
   <script type="application/ld+json">
   {
@@ -53,7 +53,7 @@
         <a href="#products">Projects</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="masthead__cv" href="Rezart_Abazi_AI_Engineer.pdf" target="_blank" rel="noopener">CV <svg class="icon"><use href="#i-down"/></svg></a>
+      <a class="masthead__cv" href="Rezart_Abazi_AI_Engineer.pdf" target="_blank" rel="noopener" data-cv>CV <svg class="icon"><use href="#i-down"/></svg></a>
     </div>
   </header>
 
@@ -273,7 +273,7 @@
           <li><a href="mailto:rezart392@gmail.com">Email <span class="close__addr">rezart392@gmail.com</span></a></li>
           <li><a href="https://www.linkedin.com/in/rezart-abazi/" target="_blank" rel="noopener">LinkedIn <svg class="icon"><use href="#i-arrow"/></svg></a></li>
           <li><a href="https://github.com/rezart95" target="_blank" rel="noopener">GitHub <svg class="icon"><use href="#i-arrow"/></svg></a></li>
-          <li><a href="Rezart_Abazi_AI_Engineer.pdf" target="_blank" rel="noopener">CV <svg class="icon"><use href="#i-down"/></svg></a></li>
+          <li><a href="Rezart_Abazi_AI_Engineer.pdf" target="_blank" rel="noopener" data-cv>CV <svg class="icon"><use href="#i-down"/></svg></a></li>
         </ul>
         <p class="close__place">Kraków, Poland</p>
       </div>
@@ -281,6 +281,20 @@
 
   </main>
 
-  <script src="main.js?v=18" defer></script>
+  <dialog class="cv-viewer" id="cv-viewer" aria-labelledby="cv-viewer-title">
+    <div class="cv-viewer__bar">
+      <h2 class="cv-viewer__title" id="cv-viewer-title">Rezart Abazi · CV</h2>
+      <div class="cv-viewer__actions">
+        <a class="cv-viewer__open" href="Rezart_Abazi_AI_Engineer.pdf" target="_blank" rel="noopener">Open PDF <svg class="icon"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--solid" href="Rezart_Abazi_AI_Engineer.pdf" download="Rezart_Abazi_CV.pdf">Download <svg class="icon"><use href="#i-down"/></svg></a>
+        <button class="btn" type="button" data-cv-close>Close</button>
+      </div>
+    </div>
+    <div class="cv-viewer__pages" data-cv-pages>
+      <p class="cv-viewer__status">Loading the CV…</p>
+    </div>
+  </dialog>
+
+  <script src="main.js?v=19" defer></script>
 </body>
 </html>

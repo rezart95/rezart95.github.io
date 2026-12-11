@@ -149,6 +149,71 @@
     }
   }
 
+  // CV viewer: the CV links open the PDF in a dialog, drawn by pdf.js (loaded on
+  // first open), with a direct download. Without the dialog API the links still
+  // open the PDF as before.
+  const viewer = document.getElementById('cv-viewer');
+  if (viewer && typeof viewer.showModal === 'function') {
+    const PDF = 'Rezart_Abazi_AI_Engineer.pdf';
+    const pagesEl = viewer.querySelector('[data-cv-pages]');
+    let doc = null, loading = null, drawnWidth = 0, drawing = null;
+
+    const load = () => loading || (loading = (async () => {
+      const pdfjs = await import('./assets/vendor/pdfjs/pdf.min.mjs');
+      pdfjs.GlobalWorkerOptions.workerSrc = 'assets/vendor/pdfjs/pdf.worker.min.mjs';
+      doc = await pdfjs.getDocument({ url: PDF, disableRange: true, disableStream: true }).promise;
+    })());
+
+    const draw = async () => {
+      const style = getComputedStyle(pagesEl);
+      const width = Math.min(794, pagesEl.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight));
+      if (!doc || Math.abs(width - drawnWidth) < 2) return;
+      drawnWidth = width;
+      const dpr = Math.min(window.devicePixelRatio || 1, 3);
+      const canvases = [];
+      for (let i = 1; i <= doc.numPages; i++) {
+        const page = await doc.getPage(i);
+        const viewport = page.getViewport({ scale: (width / page.getViewport({ scale: 1 }).width) * dpr });
+        const canvas = document.createElement('canvas');
+        canvas.width = Math.floor(viewport.width);
+        canvas.height = Math.floor(viewport.height);
+        canvas.setAttribute('role', 'img');
+        canvas.setAttribute('aria-label', `CV, page ${i} of ${doc.numPages}`);
+        await page.render({ canvasContext: canvas.getContext('2d'), viewport }).promise;
+        canvases.push(canvas);
+      }
+      pagesEl.replaceChildren(...canvases);
+    };
+    const redraw = () => (drawing = (drawing || Promise.resolve()).then(draw));
+
+    const fail = () => {
+      loading = null;
+      const p = document.createElement('p');
+      p.className = 'cv-viewer__status';
+      p.innerHTML = `The CV could not be shown here. <a href="${PDF}" target="_blank" rel="noopener">Open the PDF</a>.`;
+      pagesEl.replaceChildren(p);
+    };
+
+    const open = async () => {
+      viewer.showModal();
+      try { await load(); await redraw(); } catch (err) { fail(); }
+    };
+
+    document.querySelectorAll('a[data-cv]').forEach((a) => a.addEventListener('click', (e) => {
+      if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      open();
+    }));
+    viewer.querySelector('[data-cv-close]').addEventListener('click', () => viewer.close());
+    viewer.addEventListener('click', (e) => { if (e.target === viewer) viewer.close(); });
+    let resizeTimer = 0;
+    window.addEventListener('resize', () => {
+      if (!viewer.open || !doc) return;
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(redraw, 200);
+    });
+  }
+
   // Installable app: cache the site for offline use.
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => {

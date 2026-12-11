@@ -127,7 +127,7 @@ LangGraph · Langfuse · MCP · RAG · Python · FastAPI · Docker · AWS · GCP
 
 - Photo: `images/portrait.webp`, a crop of the owner's original Data Science Summit photo with the lanyard removed by the owner (2026-11-08). Older photos deleted.
 - Company logos: `images/aldi-nord.png`, `proctergamble.png`, `dyvenia.png`, `citi.png` (keep); Motorola Solutions logo to be added as `images/motorola-solutions.*` from Wikimedia Commons.
-- CV: `Rezart_Abazi_AI_Engineer.pdf`, rebuilt 2026-12-11 from `cv/cv.html` (two A4 pages, Geist): headline Senior AI Engineer; Motorola under its official title with the site's figures; ALDI, P&G, Dyvenia, Citi, Padova; projects MiredheLire, FashionPricing, LegalHub, Fiscal Manager; skills, certifications (AI-900, DP-900, AIE University), education, languages, interests; phone included (owner's choices).
+- CV: opens in an in-page viewer (pdf.js) with a direct download as `Rezart_Abazi_CV.pdf` (owner, 2026-12-11). `Rezart_Abazi_AI_Engineer.pdf`, rebuilt 2026-12-11 from `cv/cv.html` (two A4 pages, Geist): headline Senior AI Engineer; Motorola under its official title with the site's figures; ALDI, P&G, Dyvenia, Citi, Padova; projects MiredheLire, FashionPricing, LegalHub, Fiscal Manager; skills, certifications (AI-900, DP-900, AIE University), education, languages, interests; phone included (owner's choices).
 - Project screenshots: footbolski repo `docs/screenshots/{landing,match,teams}.png`; my-finances-analyst repo `developers_guide/screenshots/` (overview, prices, scan). App icons in `../rezart95/tools/banner/icons`.
 - No customers, testimonials, certifications or benchmarks beyond those stated above. Do not invent any.
 - Contact form: removed by owner's choice; contact is email + LinkedIn + GitHub.
