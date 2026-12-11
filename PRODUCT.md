@@ -109,7 +109,7 @@ LangGraph · Langfuse · MCP · RAG · Python · FastAPI · Docker · AWS · GCP
 - **Projects** chapter is titled "My projects" (nav: Projects): one ledger row per project, equal copy length (what ~20 words, how ~35-40), and a figure on every row: MiredheLire 1M+ products, FashionPricing 50+ brands, LegalHub 4,500+ articles (4,684 rounded down), Footbolski 60+ users, Fiscal Manager 10K+ transactions, FBGC 367 participants (owner figures for Footbolski and Fiscal Manager).
 - **Fiscal Manager** is presented as an agentic household-finance platform (analyst, forecaster, planner, researcher over MCP, writes need confirmation): **in development**; running today is the reconciled ledger and multi-signal categorisation.
 - **LegalHub** is presented as moving to **SAT-Graph RAG** (structure- and time-aware graph of codes, articles, dated versions, amendments as events): **in development**; the live LangGraph agent routes, quotes and self-grades.
-- The contact row shows the address next to "Email"; tap targets on project links are 44px; the colophon says the month of the last update.
+- The contact row shows the address next to "Email"; tap targets on project links are 44px. No footer and no "updated" date: the site must never look dated (owner, 2026-12-11).
 
 ### Owner decisions, 2026-12-10
 - The ML Thesis placeholder is now **FBGC**, with the project's own punched-card logo, on the site and the profile dock. It has no public URL; keep the `#thesis` anchor.

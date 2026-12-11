@@ -158,7 +158,7 @@ A cool, near-neutral graphite scale on white, with one warm gold doing all the a
 - **Raised Graphite** (`ink-raised`): solid button hover only.
 - **Slate** (`ink-2`): reading text in descriptions, ledger results, nav links.
 - **Cool Grey** (`muted`): dates, captions, meta lines, footnotes.
-- **Hairline** (`rule`): row dividers inside tables, the masthead base, the colophon rule.
+- **Hairline** (`rule`): row dividers inside tables, the masthead base.
 - **Bar Grey** (`bar-neutral`): the losing bar in a comparison chart.
 
 ### The Spread
@@ -187,7 +187,7 @@ A cool, near-neutral graphite scale on white, with one warm gold doing all the a
 - **Lede** (400, `lede`, lh 1.5, max 34ch): the cover pitch.
 - **Body** (400, 1.0625rem, lh 1.6; 1rem under 560px): reading text, capped at 60ch in rows and 46ch in chapter intros.
 - **Meta** (400, 0.9375rem): nav, dates, roles, product meta.
-- **Label** (400, 0.875rem, sentence case, no tracking): captions, definition terms, the figures' period line. Fine print (footnotes, colophon, shot captions) is 0.8125rem.
+- **Label** (400, 0.875rem, sentence case, no tracking): captions, definition terms, the figures' period line. Fine print (footnotes, captions) is 0.8125rem. There is no colophon: the page ends on the contact row, with no date (owner, 2026-12-11).
 
 ### Named Rules
 **The Tabular Rule.** Every figure, date and number set in `<strong>` uses tabular numerals.

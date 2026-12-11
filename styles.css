@@ -303,7 +303,6 @@ html { scrollbar-color: #C7CBD3 var(--paper); }
 .close__links a:hover { color: var(--ink); text-decoration: underline; }
 .close__addr { color: var(--muted); margin-left: 0.4em; }
 .close__place { grid-column: 11 / span 2; text-align: right; color: var(--muted); font-size: 0.9375rem; }
-.colophon { display: flex; justify-content: space-between; flex-wrap: wrap; gap: var(--s1) var(--s3); padding-block: var(--s3); background: linear-gradient(var(--rule), var(--rule)) var(--gutter) 0 / calc(100% - 2 * var(--gutter)) 1px no-repeat; font-size: 0.8125rem; color: var(--muted); }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1080px) {
