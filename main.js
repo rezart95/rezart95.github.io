@@ -214,6 +214,45 @@
     });
   }
 
+  // Share: the phone's (or the system's) share sheet where there is one, otherwise
+  // copy the link. Hidden without JavaScript, since it cannot work there.
+  const shareBtn = document.querySelector('[data-share]');
+  if (shareBtn) {
+    const data = {
+      title: 'Rezart Abazi · Senior AI Engineer',
+      text: 'Rezart Abazi, Senior AI Engineer: production AI agents, multi-agent systems and RAG.',
+      url: 'https://rezart95.github.io/',
+    };
+    const canShare = typeof navigator.share === 'function';
+    const canCopy = !!(navigator.clipboard && window.isSecureContext);
+    if (canShare || canCopy) {
+      shareBtn.hidden = false;
+      const glyph = shareBtn.querySelector('use');
+      const status = document.querySelector('[data-share-status]');
+      let reset = 0;
+      shareBtn.addEventListener('click', async () => {
+        if (canShare) {
+          try { await navigator.share(data); } catch (err) { /* closed without sharing */ }
+          return;
+        }
+        try {
+          await navigator.clipboard.writeText(data.url);
+          glyph.setAttribute('href', '#i-check');
+          shareBtn.setAttribute('aria-label', 'Link copied');
+          shareBtn.title = 'Link copied';
+          if (status) status.textContent = 'Link copied to the clipboard';
+          clearTimeout(reset);
+          reset = setTimeout(() => {
+            glyph.setAttribute('href', '#i-share');
+            shareBtn.setAttribute('aria-label', 'Share this website');
+            shareBtn.title = 'Share';
+            if (status) status.textContent = '';
+          }, 2000);
+        } catch (err) { /* clipboard refused */ }
+      });
+    }
+  }
+
   // Installable app: cache the site for offline use.
   if ('serviceWorker' in navigator) {
     window.addEventListener('load', () => {

@@ -107,10 +107,11 @@ components:
     textColor: "{colors.ink}"
     typography: "{typography.meta}"
     rounded: "{rounded.none}"
-    padding: "0.38rem 0.8rem"
+    padding: "0 0.25rem"
+    height: "40px"
   cv-control-hover:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.paper}"
+    backgroundColor: "transparent"
+    textColor: "{colors.ink}"
   key-figures-spread:
     backgroundColor: "{colors.space}"
     textColor: "{colors.space-ink}"
@@ -212,7 +213,7 @@ Flat. There is no elevation vocabulary: no drop shadows, no layered surfaces. De
 
 ## Shapes
 
-Interface chrome is square: buttons, the CV control, tracks and bars all use `rounded.none`. Rounding exists only where the depicted object is itself round: app icons keep their platform squircle (about 22% of their size: 10px at 44px, 11px at 48px, 13px at 56px). The focus ring has a 2px radius for legibility. Recurring geometry is the short gold rule (72px by 2px under the cover title, 2px over each "built" column, 2px under product figures).
+Interface chrome is square: buttons, tracks and bars all use `rounded.none`. Rounding exists only where the depicted object is itself round: app icons keep their platform squircle (about 22% of their size: 10px at 44px, 11px at 48px, 13px at 56px). The focus ring has a 2px radius for legibility. Recurring geometry is the short gold rule (72px by 2px under the cover title, 2px over each "built" column, 2px under product figures).
 
 **The Square Chrome Rule.** Actions are squared, never pills. Corner radius belongs to depicted devices and app marks, not to interface elements.
 
@@ -223,12 +224,13 @@ Plain and confident, like a report's call to action.
 - **Shape:** square corners (0), 1px `ink` border, 48px minimum height, 0 1.4rem padding, 1rem at weight 500.
 - **Primary:** `ink` fill, `paper` text. Hover moves to `ink-raised`.
 - **Secondary:** transparent with `ink` text and border. Hover fills `paper-2`.
-- **CV control:** a compact squared outline in the masthead (0.38rem 0.8rem, 0.9375rem) that inverts to `ink` fill on hover.
+- **Cover links:** the cover's "Email me" and "LinkedIn" are not boxed (owner, 2026-12-12): 1.125rem at weight 500 in `ink`, with a 2px `gold` underline at a 6px offset that turns `ink` on hover, 44px hit height, 2rem apart. Squared buttons remain only in the CV viewer (Download, Close).
+- **CV control and Share:** in the masthead, CV is a plain `ink` link with its download arrow, no border (owner, 2026-12-12), underlined on hover; beside it Share is a bare 22px share glyph (three linked dots) in a 40px hit area that turns `gold-ink` on hover and briefly becomes a check after copying the link.
 - **Focus:** 2px `gold-ink` outline, 3px offset. Transitions are colour only, 0.2s.
 - **Icons:** inline 16px stroke SVG (arrow out, download) at 0.9em, inheriting text colour.
 
 ### Navigation
-A sticky 60px masthead: the name at weight 500 on the left, section links in `ink-2` meta size, then the CV control. Links darken to `ink` and underline on hover. Under 860px the links wrap to a horizontally scrolling row with 40px targets.
+A sticky 60px masthead: the name at weight 500 on the left, section links in `ink-2` meta size, then CV and the Share icon. Links darken to `ink` and underline on hover. Under 860px the links wrap to a horizontally scrolling row with 40px targets.
 
 ### Links
 Inline links keep the text colour and take a 1px `gold` underline offset 0.22em; link groups use weight 500 and turn `gold-ink` on hover. The contact block is deliberately quiet: one ruled row with a small "Contact" heading, then email, LinkedIn, GitHub and CV all at body size. No headline, no hiring ask, no large email.

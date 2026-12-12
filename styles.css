@@ -79,12 +79,14 @@ html { scrollbar-color: #C7CBD3 var(--paper); }
 .masthead__nav { display: flex; gap: var(--s3); }
 .masthead__nav a, .masthead__cv { font-size: 0.9375rem; color: var(--ink-2); text-decoration: none; transition: color 0.2s; }
 .masthead__nav a:hover { color: var(--ink); text-decoration: underline; }
-.masthead__cv {
-  display: inline-flex; align-items: center; gap: 0.4em;
-  padding: 0.38rem 0.8rem; border: 1px solid var(--ink); border-radius: 0; color: var(--ink);
-  transition: background 0.2s, color 0.2s;
-}
-.masthead__cv:hover { background: var(--ink); color: var(--paper); }
+.masthead__cv { display: inline-flex; align-items: center; gap: 0.4em; min-height: 40px; padding: 0 0.25rem; color: var(--ink); }
+.masthead__cv:hover { color: var(--ink); text-decoration: underline; }
+.masthead__actions { display: flex; align-items: center; gap: 0.5rem; }
+.masthead__share { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0; border: 0; background: none; color: var(--ink); cursor: pointer; transition: color 0.2s; }
+.masthead__share:hover { color: var(--gold-ink); }
+.masthead__share svg { width: 22px; height: 22px; }
+.masthead__share[hidden] { display: none; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 
 /* ---------- Cover ---------- */
 .cover {
@@ -137,7 +139,9 @@ html { scrollbar-color: #C7CBD3 var(--paper); }
 .cover__role::after {
   content: ""; display: block; width: 72px; height: 2px; background: var(--gold); margin-top: clamp(1.5rem, 3vw, 2.25rem);
 }
-.cover__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: var(--s4); }
+.cover__actions { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; margin-top: var(--s4); }
+.cover__link { display: inline-flex; align-items: center; gap: 0.35em; min-height: 44px; font-size: 1.125rem; font-weight: 500; color: var(--ink); text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 6px; transition: text-decoration-color 0.2s; }
+.cover__link:hover { text-decoration-color: var(--ink); }
 
 .btn {
   display: inline-flex; align-items: center; gap: 0.5em;
@@ -373,7 +377,6 @@ html:has(.cv-viewer[open]) { overflow: hidden; }
   .cover__figure { order: 3; max-width: none; }
   .cover__figure img { aspect-ratio: 4 / 3; object-position: 50% 22%; }
   .cover__actions { order: 5; margin-top: 0; }
-  .cover__actions .btn { flex: 1 1 auto; justify-content: center; }
   .decisions { grid-template-columns: 1fr; }
   .figure-list .figure__value { font-size: 2.25rem; }
 }

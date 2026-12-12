@@ -24,7 +24,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="preload" href="assets/fonts/Geist.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=19">
+  <link rel="stylesheet" href="styles.css?v=23">
   <script>document.documentElement.classList.add('js')</script>
   <script type="application/ld+json">
   {
@@ -45,6 +45,8 @@
 
   <svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
     <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M5 11 11 5M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-share" viewBox="0 0 20 20"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="15" cy="4.5" r="2.6"/><circle cx="5" cy="10" r="2.6"/><circle cx="15" cy="15.5" r="2.6"/><path d="M7.3 8.75 12.7 5.75M7.3 11.25l5.4 3"/></g></symbol>
+    <symbol id="i-check" viewBox="0 0 20 20"><path d="M4.5 10.5 8.5 14.5 15.5 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-down" viewBox="0 0 16 16"><path d="M8 3v8M4.5 7.5 8 11l3.5-3.5M3.5 13.5h9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   </svg>
 
@@ -57,7 +59,11 @@
         <a href="#products">Projects</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="masthead__cv" href="Rezart_Abazi_AI_Engineer.pdf" target="_blank" rel="noopener" data-cv>CV <svg class="icon"><use href="#i-down"/></svg></a>
+      <div class="masthead__actions">
+        <a class="masthead__cv" href="Rezart_Abazi_AI_Engineer.pdf" target="_blank" rel="noopener" data-cv>CV <svg class="icon"><use href="#i-down"/></svg></a>
+        <button class="masthead__share" type="button" data-share hidden aria-label="Share this website" title="Share"><svg aria-hidden="true"><use href="#i-share"/></svg></button>
+      </div>
+      <span class="sr-only" aria-live="polite" data-share-status></span>
     </div>
   </header>
 
@@ -70,8 +76,8 @@
         <h1 class="cover__title" id="cover-title">Rezart Abazi</h1>
         <p class="cover__role">Senior AI Engineer</p>
         <div class="cover__actions">
-          <a class="btn btn--solid" href="mailto:rezart392@gmail.com">Email me</a>
-          <a class="btn" href="https://www.linkedin.com/in/rezart-abazi/" target="_blank" rel="noopener">LinkedIn <svg class="icon"><use href="#i-arrow"/></svg></a>
+          <a class="cover__link" href="mailto:rezart392@gmail.com">Email me</a>
+          <a class="cover__link" href="https://www.linkedin.com/in/rezart-abazi/" target="_blank" rel="noopener">LinkedIn <svg class="icon"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
       <figure class="cover__figure">
@@ -299,6 +305,6 @@
     </div>
   </dialog>
 
-  <script src="main.js?v=19" defer></script>
+  <script src="main.js?v=23" defer></script>
 </body>
 </html>

@@ -101,6 +101,7 @@ LangGraph · Langfuse · MCP · RAG · Python · FastAPI · Docker · AWS · GCP
 - The **Motorola section is too long**; the owner will supply a new description from work. Do not rewrite it before then. (Done the same day from `motorola_experience.md`: see below.)
 
 ### Owner decisions, 2026-12-11
+- A **Share** button sits next to CV in the masthead: the system share sheet (WhatsApp, LinkedIn, email…) where the browser or installed app has one, otherwise it copies https://rezart95.github.io/ and reads "Link copied"; hidden without JavaScript.
 - The cover's empty top-left holds an animated **orbit diagram** of an agentic system (orchestrator; agents, RAG, MCP tools, memory, evals, guardrails), chosen by the owner from three Gemini mock-ups (option B, "more modern and less targeted to one workplace"). Generic: no employer systems or internal names. Generated mock-ups were references only; the shipped diagram is code.
 
 ### Owner decisions, 2026-12-10 (after the critique)
