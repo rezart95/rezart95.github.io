@@ -184,10 +184,12 @@
       }
       pagesEl.replaceChildren(...canvases);
     };
-    const redraw = () => (drawing = (drawing || Promise.resolve()).then(draw));
+    // catch: one failed draw must not block every later redraw.
+    const redraw = () => (drawing = (drawing || Promise.resolve()).catch(() => {}).then(draw));
 
     const fail = () => {
       loading = null;
+      drawnWidth = 0;
       const p = document.createElement('p');
       p.className = 'cv-viewer__status';
       p.innerHTML = `The CV could not be shown here. <a href="${PDF}" target="_blank" rel="noopener">Open the PDF</a>.`;

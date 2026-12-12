@@ -1,0 +1,15 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scripts parse
+        run: node --check main.js && node --check sw.js
+      - name: Asset versions match between index.html and sw.js
+        run: |
+          for f in styles.css main.js; do
+            a=$(grep -o "$f?v=[0-9]*" index.html); b=$(grep -o "$f?v=[0-9]*" sw.js)
+            echo "index.html: $a  sw.js: $b"; [ -n "$a" ] && [ "$a" = "$b" ] || exit 1
+          done

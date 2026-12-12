@@ -1,12 +1,12 @@
 // Offline cache for the installed site. Bump VERSION whenever shipped files change,
 // together with the ?v= on styles.css and main.js in index.html and in CORE below.
-const VERSION = 'v24-2026-12-12';
+const VERSION = 'v25-2026-12-12';
 const CACHE = `rezart-${VERSION}`;
 const CORE = [
   './',
   'index.html',
-  'styles.css?v=23',
-  'main.js?v=23',
+  'styles.css?v=24',
+  'main.js?v=24',
   'favicon.svg',
   'manifest.webmanifest',
   'assets/fonts/Geist.woff2',
@@ -16,7 +16,8 @@ const CORE = [
 ];
 
 self.addEventListener('install', (event) => {
-  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(CORE)).then(() => self.skipWaiting()));
+  // One by one: a missing file must not block the new worker from installing.
+  event.waitUntil(caches.open(CACHE).then((cache) => Promise.allSettled(CORE.map((u) => cache.add(u)))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (event) => {
@@ -32,10 +33,10 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== self.location.origin) return;
 
-  // The home page, styles and scripts: network first, so new HTML never pairs
+  // The home page, styles, scripts and the CV: network first, so new HTML never pairs
   // with an old stylesheet after a deploy; the cache is only the offline fallback.
   const scopePath = new URL(self.registration.scope).pathname;
-  if (request.destination === 'style' || request.destination === 'script') {
+  if (request.destination === 'style' || request.destination === 'script' || url.pathname.endsWith('.pdf')) {
     event.respondWith(
       fetch(request)
         .then((response) => {
@@ -53,8 +54,10 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(request)
         .then((response) => {
-          const copy = response.clone();
-          caches.open(CACHE).then((cache) => cache.put('./', copy));
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(CACHE).then((cache) => cache.put('./', copy));
+          }
           return response;
         })
         .catch(() => caches.match('./'))
