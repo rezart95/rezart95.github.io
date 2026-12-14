@@ -23,9 +23,12 @@ This file sums up the recent work on the owner's other public surfaces
 ## Who he is (confirmed by the owner)
 
 - Headline title: **Senior AI Engineer**. Current employer: Motorola Solutions,
-  official title **Supply Chain AI Engineer** (use it in the Motorola block,
-  structured data; never show a different job title there). The CV shows
-  **AI Engineer** at Motorola instead (owner, 2026-12-14). On the
+  job title shown everywhere: **AI Engineer** (owner, 2026-12-14; the official
+  title is Supply Chain AI Engineer, but do not show it).
+  **Rule: the website and the CV always match.** Any change to the CV
+  (`cv/cv.html`) that also appears on the site (titles, dates, figures, roles,
+  wording of facts) is made on the site in the same change, and the reverse
+  (owner, 2026-12-14). On the
   GitHub profile, describe that work generically, with no details. The site's
   Motorola copy comes from `motorola_experience.md` (local only, git-ignored:
   it holds internal figures and names; read its "Do not publish" section first)
