@@ -224,7 +224,7 @@ Plain and confident, like a report's call to action.
 - **Shape:** square corners (0), 1px `ink` border, 48px minimum height, 0 1.4rem padding, 1rem at weight 500.
 - **Primary:** `ink` fill, `paper` text. Hover moves to `ink-raised`.
 - **Secondary:** transparent with `ink` text and border. Hover fills `paper-2`.
-- **Cover links:** the cover's "Email me" and "LinkedIn" are not boxed (owner, 2026-12-12): 1.125rem at weight 500 in `ink`, with a 2px `gold` underline at a 6px offset that turns `ink` on hover, 44px hit height, 2rem apart. Squared buttons remain only in the CV viewer (Download, Close).
+- **Cover:** no contact links on the cover (owner, 2026-12-14); the visitor reads to the end and contacts him from the contact row. Squared buttons remain only in the CV viewer (Download, Close).
 - **CV control and Share:** in the masthead, CV is a plain `ink` link with its download arrow, no border (owner, 2026-12-12), underlined on hover; beside it Share is a bare 22px share glyph (three linked dots) in a 40px hit area that turns `gold-ink` on hover and briefly becomes a check after copying the link.
 - **Focus:** 2px `gold-ink` outline, 3px offset. Transitions are colour only, 0.2s.
 - **Icons:** inline 16px stroke SVG (arrow out, download) at 0.9em, inheriting text colour.

@@ -139,9 +139,6 @@ html { scrollbar-color: #C7CBD3 var(--paper); }
 .cover__role::after {
   content: ""; display: block; width: 72px; height: 2px; background: var(--gold); margin-top: clamp(1.5rem, 3vw, 2.25rem);
 }
-.cover__actions { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; margin-top: var(--s4); }
-.cover__link { display: inline-flex; align-items: center; gap: 0.35em; min-height: 44px; font-size: 1.125rem; font-weight: 500; color: var(--ink); text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 6px; transition: text-decoration-color 0.2s; }
-.cover__link:hover { text-decoration-color: var(--ink); }
 
 .btn {
   display: inline-flex; align-items: center; gap: 0.5em;
@@ -373,7 +370,6 @@ html:has(.cv-viewer[open]) { overflow: hidden; }
   .cover__title { order: 2; }
   .cover__figure { order: 3; max-width: none; }
   .cover__figure img { aspect-ratio: 4 / 3; object-position: 50% 22%; }
-  .cover__actions { order: 5; margin-top: 0; }
   .decisions { grid-template-columns: 1fr; }
   .figure-list .figure__value { font-size: 2.25rem; }
 }
