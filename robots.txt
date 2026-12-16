@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+# Project notes (CLAUDE.md, PRODUCT.md, ...) are served but not meant for search.
+Disallow: /*.md$
+
+Sitemap: https://rezart95.github.io/sitemap.xml
